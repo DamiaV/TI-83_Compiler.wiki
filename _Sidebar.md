@@ -1,3 +1,3 @@
-- [How to compile/decompile](https://github.com/Darmo117/TI-83_Compiler/wiki/Compiling-Decompiling)
+- [How to compile/decompile](https://github.com/Darmo117/TI-83_Compiler/wiki/How-to-compile-and-decompile)
   - [Programs optimisation](https://github.com/Darmo117/TI-83_Compiler/wiki/Programs-optimisation)
 - [Instructions](https://github.com/Darmo117/TI-83_Compiler/wiki/Instructions)

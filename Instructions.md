@@ -1,4 +1,4 @@
-The following table shows all calculator instructions available.
+The following table shows all available calculator instructions.
 
 <table>
   <tr>

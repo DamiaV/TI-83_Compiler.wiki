@@ -1,0 +1,5 @@
+- [How to compile/decompile](https://github.com/Darmo117/TI-83_Compiler/wiki/Compiling-Decompiling)
+  - [Programs optimisation]()
+- [Syntax]()
+  - [Instructions]()
+  - [Escaping entities]()

@@ -18,7 +18,7 @@ Contents:
   <tr><td><code>ε</code>*</td><td><code>&amp;epsilon;</code></td><td></td></tr>
   <tr><td><code>θ</code>*</td><td><code>&amp;theta;</code> or <code>&amp;thêta;</code></td><td></td></tr>
   <tr><td><code>λ</code>*</td><td><code>&amp;lambda;</code></td><td></td></tr>
-  <tr><td><code>μ</code>*</td><td><code>&amp;mu;</code></td><td></td></tr>
+  <tr><td><code>μ</code>*</td><td><code>&amp;mu;</code> or <code>µ</code></td><td>The alternative µ is the ASCII micro symbol</td></tr>
   <tr><td><code>π</code>*</td><td><code>&amp;pi;</code></td><td></td></tr>
   <tr><td><code>ρ</code>*</td><td><code>&amp;rho;</code> or <code>&amp;rhô;</code></td><td></td></tr>
   <tr><td><code>Σ</code>*</td><td><code>&amp;Sigma;</code></td><td></td></tr>

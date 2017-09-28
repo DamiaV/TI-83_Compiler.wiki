@@ -9,7 +9,6 @@ Contents:
 **character can be used directly, without the entity*
 <table>
   <tr><th>Character</th><th>Alternative</th><th>Note</th></tr>
-  <tr><td><code><i>e</i></code></td><td><code>&amp;exp;</code></td><td>Exponential, Euler's number</td></tr>
   <tr><td><code>ʟ</code>*</td><td><code>&amp;list;</code> or <code>&amp;liste;</code></td><td></td></tr>
   <tr><td><code>ᴇ</code>*</td><td><code>&amp;expon;</code> or <code>&amp;expos;</code></td><td></td></tr>
   <tr><td><code>α</code>*</td><td><code>&amp;alpha;</code></td><td></td></tr>

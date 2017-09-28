@@ -56,3 +56,17 @@ Lists can be written as:
 ### Instructions
 
 **WIP**
+<table>
+  <tr>
+    <th colspan="2">English</th>
+    <th colspan="2">Français</th>
+    <th rowspan="2">Token</th>
+    <th rowspan="2">Note</th>
+  </tr>
+  <tr>
+    <th>Calculator</th>
+    <th>Source file</th>
+    <th>Calculator</th>
+    <th>Source file</th>
+  </tr>
+</table>

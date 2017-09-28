@@ -10,8 +10,8 @@ Contents:
 <table>
   <tr><th>Character</th><th>Alternative</th><th>Note</th></tr>
   <tr><td><code><i>e</i></code></td><td><code>&amp;exp;</code></td><td>Exponential, Euler's number</td></tr>
-  <tr><td><code>ʟ</code>*</td><td><code>&amp;list;</code></td><td></td></tr>
-  <tr><td><code>ᴇ</code>*</td><td><code>&amp;expon;</code></td><td></td></tr>
+  <tr><td><code>ʟ</code>*</td><td><code>&amp;list;</code> or <code>&amp;liste;</code></td><td></td></tr>
+  <tr><td><code>ᴇ</code>*</td><td><code>&amp;expon;</code> or <code>&amp;expos;</code></td><td></td></tr>
   <tr><td><code>α</code>*</td><td><code>&amp;alpha;</code></td><td></td></tr>
   <tr><td><code>β</code>*</td><td><code>&amp;beta;</code> or <code>&amp;bêta;</code></td><td></td></tr>
   <tr><td><code>Δ</code>*</td><td><code>&amp;Delta;</code></td><td></td></tr>
@@ -26,7 +26,7 @@ Contents:
   <tr><td><code>σ</code>*</td><td><code>&amp;sigma;</code></td><td></td></tr>
   <tr><td><code>τ</code>*</td><td><code>&amp;tau;</code></td><td></td></tr>
   <tr><td><code>ϕ</code>*</td><td><code>&amp;phi;</code></td><td></td></tr>
-  <tr><td><code>χ</code>*</td><td><code>&amp;chi;</code></td><td>Not available yet</td></tr>
+  <tr><td><i><code>χ</code>*</i></td><td><i><code>&amp;chi;</code></i></td><td><i>Coming v1.2</i></td></tr>
   <tr><td><code>Ω</code>*</td><td><code>&amp;Omega;</code> or <code>&amp;Oméga;</code></td><td></td></tr>
   <tr><td><code>Ϝ</code>*</td><td><code>&amp;digamma;</code> or <code>&amp;F;</code></td><td></td></tr>
   <tr><td><code><sup>r</sup></code></td><td><code>&amp;exponr;</code> or <code>&amp;exposr;</code></td><td></td></tr>

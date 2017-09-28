@@ -41,9 +41,9 @@ Contents:
   <tr><td><code>x&#772;1</code></td><td><code>&amp;xmean1;</code> or <code>&amp;xmoy1;</code></td><td></td></tr>
   <tr><td><code>x&#772;2</code></td><td><code>&amp;xmean2;</code> or <code>&amp;xmoy2;</code></td><td></td></tr>
   <tr><td><code><b>N</b></code></td><td><code>&amp;N;</code></td><td></td></tr>
-  <tr><td><code>&#9723;</code></td><td><code>&amp;square;</code> or <code>&amp;carré;</code></td><td>Plot square pointer</td></tr>
-  <tr><td><code>&#128930;</code></td><td><code>&amp;cross;</code> or <code>&amp;croix;</code></td><td>Plot cross pointer</td></tr>
-  <tr><td><code>·</code>*</td><td><code>&amp;point;</code> or <code>&amp;dot;</code></td><td>Plot pixel pointer</td></tr>
+  <tr><td><code>&#9723;</code></td><td><code>&amp;square;</code> or <code>&amp;carré;</code></td><td>Square plot pointer</td></tr>
+  <tr><td><code>&#128930;</code></td><td><code>&amp;cross;</code> or <code>&amp;croix;</code></td><td>Cross plot pointer</td></tr>
+  <tr><td><code>·</code>*</td><td><code>&amp;point;</code> or <code>&amp;dot;</code></td><td>Pixel plot pointer</td></tr>
 </table>
 
 Instructions like `Zθmax` can be written with alternative characters (`Z&theta;max`).

@@ -55,7 +55,7 @@ Lists can be written as:
 
 ### Instructions
 
-**WIP**
+*WIP*
 <table>
   <tr>
     <th colspan="2">English</th>

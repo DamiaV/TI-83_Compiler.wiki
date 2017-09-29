@@ -841,10 +841,265 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>Sx<sub>1</sub></code></td>
+    <td colspan="2"><code>Sx1</code></td>
+    <td><code>0x622C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>n<sub>1</sub></code></td>
+    <td colspan="2"><code>n1</code></td>
+    <td><code>0x622D</code></td>
+    <td></td>
+  </tr>
+  <tr>
     <td colspan="2"><code>x&#772;<sub>2</sub></code></td>
     <td><code>&amp;xmean2;</code></td>
     <td><code>&amp;xmoy2;</code></td>
-    <td><code>0x622C</code></td>
+    <td><code>0x622E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Sx<sub>2</sub></code></td>
+    <td colspan="2"><code>Sx2</code></td>
+    <td><code>0x622F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>n<sub>2</sub></code></td>
+    <td colspan="2"><code>n2</code></td>
+    <td><code>0x6230</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Sxp</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6231</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>lower</code></td>
+    <td><code>inf</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6232</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>upper</code></td>
+    <td><code>sup</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6233</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>s</code></td>
+    <td colspan="2"><code>_s</code></td>
+    <td><code>0x6234</code></td>
+    <td>Variable s</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>r²</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6235</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>R²</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6236</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ZXscl</code></td>
+    <td><code>ZXpas</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6300</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ZYscl</code></td>
+    <td><code>ZYpas</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6301</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Xscl</code></td>
+    <td><code>Xgrad</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6302</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Yscl</code></td>
+    <td><code>Ygrad</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6303</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>u(<i>n</i>Min)</code></td>
+    <td colspan="2"><code>u(nMin)</code></td>
+    <td><code>0x6304</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>v(<i>n</i>Min)</code></td>
+    <td colspan="2"><code>v(nMin)</code></td>
+    <td><code>0x6305</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Zu(<i>n</i>Min)</code></td>
+    <td colspan="2"><code>Zu(nMin)</code></td>
+    <td><code>0x6308</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Zv(<i>n</i>Min)</code></td>
+    <td colspan="2"><code>Zv(nMin)</code></td>
+    <td><code>0x6309</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Xmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Xmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ymin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ymax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Tmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Tmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x630F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>θmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6310</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>θmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6311</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZXmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6312</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZXmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6313</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZYmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6314</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZYmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6315</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Zθmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6316</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Zθmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6317</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZTmin</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6318</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZTmax</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6319</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>TblStart</code></td>
+    <td><code>DébutTbl</code></td>
+    <td colspan="2"></td>
+    <td><code>0x631A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>PlotStart</code></td>
+    <td><code>PointDébut</code></td>
+    <td colspan="2"></td>
+    <td><code>0x631B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ZPlotStart</code></td>
+    <td><code>ZPointDébut</code></td>
+    <td colspan="2"></td>
+    <td><code>0x631C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><i>n</i>Max</code></td>
+    <td colspan="2"><code>nMax</code></td>
+    <td><code>0x631D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Z<i>n</i>Max</code></td>
+    <td colspan="2"><code>ZnMax</code></td>
+    <td><code>0x631E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><i>n</i>Min</code></td>
+    <td colspan="2"><code>nMin</code></td>
+    <td><code>0x631F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Z<i>n</i>Min</code></td>
+    <td colspan="2"><code>ZnMin</code></td>
+    <td><code>0x6320</code></td>
     <td></td>
   </tr>
 </table>

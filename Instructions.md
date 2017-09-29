@@ -58,15 +58,524 @@ Lists can be written as:
 *WIP*
 <table>
   <tr>
-    <th colspan="2">English</th>
-    <th colspan="2">Français</th>
+    <th colspan="2">Calculator</th>
+    <th colspan="2">Source file (if different)</th>
     <th rowspan="2">Token</th>
     <th rowspan="2">Note</th>
   </tr>
   <tr>
-    <th>Calculator</th>
-    <th>Source file</th>
-    <th>Calculator</th>
-    <th>Source file</th>
+    <th>English</th>
+    <th>French</th>
+    <th>English</th>
+    <th>French</th>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;DMS</code></td>
+    <td colspan="2"><code>&gt;DMS</code></td>
+    <td><code>0x01</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;Dec</code></td>
+    <td colspan="2"><code>&gt;Dec</code></td>
+    <td><code>0x02</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;Frac</code></td>
+    <td colspan="2"><code>&gt;Frac</code></td>
+    <td><code>0x03</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>→</code></td>
+    <td colspan="2"><code>-&gt;</code></td>
+    <td><code>0x04</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>BoxPlot</code></td>
+    <td><code>Carré</code></td>
+    <td colspan="2"></td>
+    <td><code>0x05</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>[</code></td>
+    <td colspan="2"></td>
+    <td><code>0x06</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>]</code></td>
+    <td colspan="2"></td>
+    <td><code>0x07</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>{</code></td>
+    <td colspan="2"></td>
+    <td><code>0x08</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>}</code></td>
+    <td colspan="2"></td>
+    <td><code>0x09</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sup>r</sup></code></td>
+    <td><code>&amp;exponr;</code></td>
+    <td><code>&amp;exposr;</code></td>
+    <td><code>0x0A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>°</code></td>
+    <td colspan="2"></td>
+    <td><code>0x0B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>⁻¹</code></td>
+    <td colspan="2"><code>⁻¹</code> or <code>^(-1)</code> or <code>^(_-1)</code></td>
+    <td><code>0x0C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>²</code></td>
+    <td colspan="2"><code>²</code> or <code>^(2)</code></td>
+    <td><code>0x0D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sup>T</sup></code></td>
+    <td><code>&amp;transpose;</code></td>
+    <td><code>&amp;transposée;</code></td>
+    <td><code>0x0E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>³</code></td>
+    <td colspan="2"><code>³</code> or <code>^(3)</code></td>
+    <td><code>0x0F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x10</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>)</code></td>
+    <td colspan="2"></td>
+    <td><code>0x11</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>round(</code></td>
+    <td><code>arrondi(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x12</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>pxl-Test(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x13</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>augment(</code></td>
+    <td><code>chaîne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x14</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>rowSwap(</code></td>
+    <td><code>permutLigne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x15</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>row+(</code></td>
+    <td><code>ligne+(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x16</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>*row(</code></td>
+    <td><code>*ligne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x17</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>*row+(</code></td>
+    <td><code>*ligne+(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x18</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>max(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x19</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>min(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x1A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>R&#9654;Pr(</code></td>
+    <td colspan="2"><code>R&gt;Pr(</code></td>
+    <td><code>0x1B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>R&#9654;Pθ(</code></td>
+    <td colspan="2"><code>R&gt;Pθ(</code></td>
+    <td><code>0xC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>P&#9654;Rx(</code></td>
+    <td colspan="2"><code>P&gt;Rx(</code></td>
+    <td><code>0x1D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>P&#9654;Ry(</code></td>
+    <td colspan="2"><code>P&gt;Ry(</code></td>
+    <td><code>0x1E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>median(</code></td>
+    <td><code>médiane(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x1F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>randM(</code></td>
+    <td><code>matAléat(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x20</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>mean(</code></td>
+    <td><code>moyenne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x21</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>solve(</code></td>
+    <td><code>résoudre(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x22</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>seq(</code></td>
+    <td><code>suite(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x23</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>fnInt(</code></td>
+    <td><code>intégrFonct(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x24</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>nDeriv(</code></td>
+    <td><code>nbreDériv(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x25</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>fMin(</code></td>
+    <td><code>xfMin(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x27</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>fMax(</code></td>
+    <td><code>xfMax(</code></td>
+    <td colspan="2"></td>
+    <td><code>0x28</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code> </code></td>
+    <td colspan="2"></td>
+    <td><code>0x29</code></td>
+    <td>Space character</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>"</code></td>
+    <td colspan="2"></td>
+    <td><code>0x2A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>,</code></td>
+    <td colspan="2"></td>
+    <td><code>0x2B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><i>i</i></code></td>
+    <td colspan="2"><code>i_</code></td>
+    <td><code>0x2C</code></td>
+    <td>Imaginary number</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>!</code></td>
+    <td colspan="2"></td>
+    <td><code>0x2D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>CubicReg</code></td>
+    <td><code>RégCubique</code></td>
+    <td colspan="2"></td>
+    <td><code>0x2E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>QuartReg</code></td>
+    <td><code>RegQuatre</code></td>
+    <td colspan="2"></td>
+    <td><code>0x2F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>0</code> to <code>9</code></td>
+    <td colspan="2"></td>
+    <td><code>0x30</code> to <code>0x39</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>.</code></td>
+    <td colspan="2"></td>
+    <td><code>0x3A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ᴇ</code></td>
+    <td><code>ᴇ</code> or <code>&amp;expon;</code></td>
+    <td><code>ᴇ</code> or <code>&amp;expos;</code></td>
+    <td><code>0x3B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>or</code></td>
+    <td><code>ou</code></td>
+    <td colspan="2"></td>
+    <td><code>0x3C</code></td>
+    <td>Don't forget spaces before and after</td>
+  </tr>
+  <tr>
+    <td><code>xor</code></td>
+    <td><code>ouExcl</code></td>
+    <td colspan="2"></td>
+    <td><code>0x3D</code></td>
+    <td>Don't forget spaces before and after</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>:</code></td>
+    <td colspan="2"></td>
+    <td><code>0x3E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>and</code></td>
+    <td><code>et</code></td>
+    <td colspan="2"></td>
+    <td><code>0x40</code></td>
+    <td>Don't forget spaces before and after</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>A</code> to <code>Z</code></td>
+    <td colspan="2"></td>
+    <td><code>0x41</code> to <code>0x5A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>θ</code></td>
+    <td><code>θ</code> or <code>&amp;theta;</code></td>
+    <td><code>θ</code> or <code>&amp;thêta;</code></td>
+    <td><code>0x5B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>[A]</code> to <code>[J]</code></td>
+    <td colspan="2"></td>
+    <td><code>0x5C00</code> to <code>0x5C09</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>L<sub>1</sub></code> to <code>L<sub>6</sub></code></td>
+    <td colspan="2"><code>L1</code> to <code>L6</code></td>
+    <td><code>0x5D00</code> to <code>0x5D06</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>1</sub></code> to <code>Y<sub>9</sub></code></td>
+    <td colspan="2"><code>Y1</code> to <code>Y9</code></td>
+    <td><code>0x5E10</code> to <code>0x5E18</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>0</sub></code></td>
+    <td colspan="2"><code>Y0</code></td>
+    <td><code>0x5E19</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>1T</sub></code></td>
+    <td colspan="2"><code>X1T</code></td>
+    <td><code>0x5E20</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>1T</sub></code></td>
+    <td colspan="2"><code>Y1T</code></td>
+    <td><code>0x5E21</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>2T</sub></code></td>
+    <td colspan="2"><code>X2T</code></td>
+    <td><code>0x5E22</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>2T</sub></code></td>
+    <td colspan="2"><code>Y2T</code></td>
+    <td><code>0x5E23</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>3T</sub></code></td>
+    <td colspan="2"><code>X3T</code></td>
+    <td><code>0x5E24</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>3T</sub></code></td>
+    <td colspan="2"><code>Y3T</code></td>
+    <td><code>0x5E25</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>4T</sub></code></td>
+    <td colspan="2"><code>X4T</code></td>
+    <td><code>0x5E26</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>4T</sub></code></td>
+    <td colspan="2"><code>Y4T</code></td>
+    <td><code>0x5E27</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>5T</sub></code></td>
+    <td colspan="2"><code>X5T</code></td>
+    <td><code>0x5E28</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>5T</sub></code></td>
+    <td colspan="2"><code>Y5T</code></td>
+    <td><code>0x5E29</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>X<sub>6T</sub></code></td>
+    <td colspan="2"><code>X6T</code></td>
+    <td><code>0x5E2A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Y<sub>6T</sub></code></td>
+    <td colspan="2"><code>Y6T</code></td>
+    <td><code>0x5E2B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>r<sub>1</sub></code> to <code>r<sub>6</sub></code></td>
+    <td colspan="2"><code>r1</code> to <code>r6</code></td>
+    <td><code>0x5E40</code> to <code>0x5E45</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>u</code></td>
+    <td colspan="2"><code>_u</code></td>
+    <td><code>0x5E80</code></td>
+    <td>Sequence variable</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>v</code></td>
+    <td colspan="2"><code>_v</code></td>
+    <td><code>0x5E81</code></td>
+    <td>Sequence variable</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>w</code></td>
+    <td colspan="2"><code>_w</code></td>
+    <td><code>0x5E82</code></td>
+    <td>Sequence variable</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>prgm</code></td>
+    <td colspan="2"></td>
+    <td><code>0x5F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Pic1</code> to <code>Pic9</code></td>
+    <td><code>Img1</code> to <code>Img9</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6000</code> to <code>0x6008</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Pic0</code></td>
+    <td><code>Img0</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6009</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>GDB1</code> to <code>GDB9</code></td>
+    <td><code>BDG1</code> to <code>BDG9</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6100</code> to <code>0x6108</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>GDB0</code></td>
+    <td><code>BDG0</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6109</code></td>
+    <td></td>
   </tr>
 </table>

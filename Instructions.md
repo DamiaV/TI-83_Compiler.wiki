@@ -35,11 +35,11 @@ Contents:
   <tr><td><code>⁻¹</code></td><td><code>^(-1)</code> or <code>^(_-1)</code></td><td></td></tr>
   <tr><td><code>x&#772;</code>*</td><td><code>&amp;xmean;</code> or <code>&amp;xmoy;</code></td><td></td></tr>
   <tr><td><code>y&#772;</code>*</td><td><code>&amp;ymean;</code> or <code>&amp;ymoy;</code></td><td></td></tr>
-  <tr><td><code>p&#770;</code>*</td><td><code>&amp;circ;</code></td><td></td></tr>
-  <tr><td><code>p&#770;1</code>*</td><td><code>&amp;circ1;</code></td><td></td></tr>
-  <tr><td><code>p&#770;2</code>*</td><td><code>&amp;circ2;</code></td><td></td></tr>
-  <tr><td><code>x&#772;1</code>*</td><td><code>&amp;xmean1;</code> or <code>&amp;xmoy1;</code></td><td></td></tr>
-  <tr><td><code>x&#772;2</code>*</td><td><code>&amp;xmean2;</code> or <code>&amp;xmoy2;</code></td><td></td></tr>
+  <tr><td><code>p&#770;</code>*</td><td><code>&amp;pcirc;</code></td><td></td></tr>
+  <tr><td><code>p&#770;<sub>1</sub></code>*</td><td><code>&amp;pcirc1;</code></td><td></td></tr>
+  <tr><td><code>p&#770;<sub>2</sub></code>*</td><td><code>&amp;pcirc2;</code></td><td></td></tr>
+  <tr><td><code>x&#772;<sub>1</sub></code>*</td><td><code>&amp;xmean1;</code> or <code>&amp;xmoy1;</code></td><td></td></tr>
+  <tr><td><code>x&#772;<sub>2</sub></code>*</td><td><code>&amp;xmean2;</code> or <code>&amp;xmoy2;</code></td><td></td></tr>
   <tr><td><code><b>N</b></code>*</td><td><code>&amp;N;</code></td><td></td></tr>
   <tr><td><code>&#9723;</code>*</td><td><code>&amp;square;</code> or <code>&amp;carré;</code></td><td>Square plot pointer</td></tr>
   <tr><td><code>&#128930;</code>*</td><td><code>&amp;cross;</code> or <code>&amp;croix;</code></td><td>Cross plot pointer</td></tr>
@@ -576,6 +576,275 @@ Lists can be written as:
     <td><code>BDG0</code></td>
     <td colspan="2"></td>
     <td><code>0x6109</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>RegEq</code></td>
+    <td><code>EqReg</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6201</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>n</code></td>
+    <td colspan="2"><code>_n</code></td>
+    <td><code>0x6202</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x&#772;</code></td>
+    <td><code>&amp;xmean;</code></td>
+    <td><code>&amp;xmoy;</code></td>
+    <td><code>0x6203</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σx</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6204</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σx²</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6205</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Sx</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6206</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>σx</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6207</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>minX</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6208</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>maxX</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6209</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>minY</code></td>
+    <td colspan="2"></td>
+    <td><code>0x620A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>maxY</code></td>
+    <td colspan="2"></td>
+    <td><code>0x620B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>y&#772;</code></td>
+    <td><code>&amp;ymean;</code></td>
+    <td><code>&amp;ymoy;</code></td>
+    <td><code>0x620C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σy</code></td>
+    <td colspan="2"></td>
+    <td><code>0x620D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σy²</code></td>
+    <td colspan="2"></td>
+    <td><code>0x620E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Sy</code></td>
+    <td colspan="2"></td>
+    <td><code>0x620F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>σy</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6210</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σxy</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6211</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>r</code></td>
+    <td colspan="2"><code>_r</code></td>
+    <td><code>0x6212</code></td>
+    <td>Variable r</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Med</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6213</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Q<sub>1</sub></code></td>
+    <td colspan="2"><code>Q1</code></td>
+    <td><code>0x6214</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Q<sub>3</sub></code></td>
+    <td colspan="2"><code>Q3</code></td>
+    <td><code>0x6215</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>a</code></td>
+    <td colspan="2"><code>_a</code></td>
+    <td><code>0x6216</code></td>
+    <td>Variable a</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>b</code></td>
+    <td colspan="2"><code>_b</code></td>
+    <td><code>0x6217</code></td>
+    <td>Variable b</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>c</code></td>
+    <td colspan="2"><code>_c</code></td>
+    <td><code>0x6218</code></td>
+    <td>Variable c</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>d</code></td>
+    <td colspan="2"><code>_d</code></td>
+    <td><code>0x6219</code></td>
+    <td>Variable d</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>e</code></td>
+    <td colspan="2"><code>_e</code></td>
+    <td><code>0x621A</code></td>
+    <td>Variable e</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x<sub>1</sub></code></td>
+    <td colspan="2"><code>x1</code></td>
+    <td><code>0x621B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x<sub>2</sub></code></td>
+    <td colspan="2"><code>x2</code></td>
+    <td><code>0x621C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x<sub>3</sub></code></td>
+    <td colspan="2"><code>x3</code></td>
+    <td><code>0x621D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>y<sub>1</sub></code></td>
+    <td colspan="2"><code>y1</code></td>
+    <td><code>0x621E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>y<sub>2</sub></code></td>
+    <td colspan="2"><code>y2</code></td>
+    <td><code>0x621F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>y<sub>3</sub></code></td>
+    <td colspan="2"><code>y3</code></td>
+    <td><code>0x6220</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><i>n</i></code></td>
+    <td colspan="2"><code>n_</code></td>
+    <td><code>0x6221</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>p</code></td>
+    <td colspan="2"><code>_p</code></td>
+    <td><code>0x6222</code></td>
+    <td>Variable p</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>z</code></td>
+    <td colspan="2"><code>_z</code></td>
+    <td><code>0x6223</code></td>
+    <td>Variable z</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>t</code></td>
+    <td colspan="2"><code>_t</code></td>
+    <td><code>0x6224</code></td>
+    <td>Variable t</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>χ²</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6225</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ϝ</code></td>
+    <td colspan="2"><code>&amp;digamma;</code> or <code>&amp;F;</code></td>
+    <td><code>0x6226</code></td>
+    <td>Digamma</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>df</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6227</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>p&#770;</code></td>
+    <td colspan="2"><code>&amp;pcirc;</code></td>
+    <td><code>0x6228</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>p&#770;<sub>1</sub></code></td>
+    <td colspan="2"><code>&amp;pcirc1;</code></td>
+    <td><code>0x6229</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>p&#770;<sub>2</sub></code></td>
+    <td colspan="2"><code>&amp;pcirc2;</code></td>
+    <td><code>0x622A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x&#772;<sub>1</sub></code></td>
+    <td><code>&amp;xmean1;</code></td>
+    <td><code>&amp;xmoy1;</code></td>
+    <td><code>0x622B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>x&#772;<sub>2</sub></code></td>
+    <td><code>&amp;xmean2;</code></td>
+    <td><code>&amp;xmoy2;</code></td>
+    <td><code>0x622C</code></td>
     <td></td>
   </tr>
 </table>

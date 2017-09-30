@@ -3010,12 +3010,6 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Í</code></td>
-    <td colspan="2"></td>
-    <td><code>0xBBCD</code></td>
-    <td></td>
-  </tr>
-  <tr>
     <td colspan="2"><code>√(</code></td>
     <td><code>√(</code> or <code>sqrt(</code></td>
     <td><code>√(</code> or <code>racine(</code></td>

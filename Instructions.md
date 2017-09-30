@@ -1964,4 +1964,1069 @@ Lists can be written as:
     <td><code>0xBA</code></td>
     <td></td>
   </tr>
+  <tr>
+    <td><code>npv(</code></td>
+    <td><code>vActNet(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB00</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>irr(</code></td>
+    <td><code>tauxRi(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB01</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>bal(</code></td>
+    <td><code>paSolde(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB02</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ΣPrn(</code></td>
+    <td><code>paSomPrinc(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB03</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ΣInt(</code></td>
+    <td><code>paInt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB04</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;Nom(</code></td>
+    <td colspan="2"><code>>Nom(</code></code></td>
+    <td><code>0xBB05</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;Eff(</code></td>
+    <td colspan="2"><code>>Eff(</code></code></td>
+    <td><code>0xBB06</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>dbd(</code></td>
+    <td><code>jed(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB07</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>lcm(</code></td>
+    <td><code>ppcm(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB08</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>gcd(</code></td>
+    <td><code>pgcd(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB09</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>randInt(</code></td>
+    <td><code>entAléat(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>randBin(</code></td>
+    <td><code>BinAléat(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>sub(</code></td>
+    <td><code>sous-Chaîne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>stdDev(</code></td>
+    <td><code>ecart-type(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>variance(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>inString(</code></td>
+    <td><code>carChaîne(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB0F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>normalcdf(</code></td>
+    <td><code>normalFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB10</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>invNorm(</code></td>
+    <td><code>FracNormale(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB11</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tcdf(</code></td>
+    <td><code>studentFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB12</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>χ²cdf(</code></td>
+    <td><code>χ²FRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB13</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ϝcdf(</code></td>
+    <td><code>ϜFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB14</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>binompdf(</code></td>
+    <td><code>binomFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB15</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>binomcdf(</code></td>
+    <td><code>binomFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB16</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>poissonpdf(</code></td>
+    <td><code>poissonFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB17</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>poissoncdf(</code></td>
+    <td><code>poissonFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB18</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>geometpdf(</code></td>
+    <td><code>géometFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB19</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>geometcdf(</code></td>
+    <td><code>géometFRép(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>normalpdf(</code></td>
+    <td><code>normalFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tpdf(</code></td>
+    <td><code>studentFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>χ²pdf(</code></td>
+    <td><code>χ²Fdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ϝpdf(</code></td>
+    <td><code>ϜFdp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>randNorm(</code></td>
+    <td><code>normAléat(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB1F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tvm_Pmt(</code></td>
+    <td><code>vat_Pmt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB20</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tvm_I%</code></td>
+    <td><code>vat_I%</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB21</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tvm_PV</code></td>
+    <td><code>vat_Vact</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB22</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tvm_<b>N</b></code></td>
+    <td><code>vat_<b>N</b></code></td>
+    <td><code>tvm_N</code></td>
+    <td><code>vat_N</code></td>
+    <td><code>0xBB23</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tvm_FV</code></td>
+    <td><code>vat_Vacq</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB24</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>conj(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB25</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>real(</code></td>
+    <td><code>réel(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB26</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>imag(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB27</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>angle(</code></td>
+    <td><code>argument(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB28</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>cumSum(</code></td>
+    <td><code>somCum(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB29</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>expr(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB2A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>length(</code></td>
+    <td><code>longueur(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB2B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ΔList(</code></td>
+    <td><code>ΔListe(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB2C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ref(</code></td>
+    <td><code>Gauss(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB2D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>rref(</code></td>
+    <td><code>Gauss-Jordan(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB2E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9654;Rect</code></td>
+    <td colspan="2"><code>&gt;Rect</code></td>
+    <td><code>0xBB2F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>&#9654;Polar</code></td>
+    <td><code>&#9654;Polaire</code></td>
+    <td><code>&gt;Polar</code></td>
+    <td><code>&gt;Polaire</code></td>
+    <td><code>0xBB30</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code><i>e</i></code></td>
+    <td><code>e_</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB31</code></td>
+    <td>Exponential number (Euler's constant)</td>
+  </tr>
+  <tr>
+    <td><code>SinReg</code></td>
+    <td><code>RegSin</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB32</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>Logistic</code></td>
+    <td><code>Logistique</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB33</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>LinRegTTest</code></td>
+    <td><code>RegLinTTest</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB34</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>ShadeNorm(</code></td>
+    <td><code>OmbreNorm(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB35</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Shade_t(</code></td>
+    <td><code>Ombre_t(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB36</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Shadeχ²(</code></td>
+    <td><code>Ombreχ²(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB37</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ShadeϜ(</code></td>
+    <td><code>OmbreϜ(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB38</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Matr&#9654;list(</code></td>
+    <td><code>Matr&#9654;liste(</code></td>
+    <td><code>Matr>list(</code></code></td>
+    <td><code>Matr>liste(</code></code></td>
+    <td><code>0xBB39</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>List&#9654;matr(</code></td>
+    <td><code>Liste&#9654;matr(</code></td>
+    <td><code>List>matr(</code></code></td>
+    <td><code>Liste>matr(</code></code></td>
+    <td><code>0xBB3A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Z-Test(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB3B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>T-Test</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB3C</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>2-SampZTest(</code></td>
+    <td colspan="2"><code>2-CompZTest(</code></td>
+    <td><code>0xBB3D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>1-PropZTest(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB3E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>2-PropZTest(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB3F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>χ²-Test(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB40</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ZInterval</code></td>
+    <td><code>ZIntConf</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB41</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>2-SampZInt(</code></td>
+    <td><code>2-CompZInt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB42</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>1-PropZInt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB43</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>2-PropZInt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB44</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>GraphStyle(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB45</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>2-SampTTest</code></td>
+    <td><code>2-CompTTest</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB46</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>2-SampϜTest</code></td>
+    <td><code>2-CompϜTest</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB47</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>TInterval</code></td>
+    <td><code>TIntConf</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB48</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>2-SampTInt</code></td>
+    <td><code>2-CompTInt</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB49</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>SetUpEditor</code></td>
+    <td><code>ListesDéfaut</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB4A</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>Pmt_End</code></td>
+    <td><code>Pmt_Fin</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB4B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Pmt_Bgn</code></td>
+    <td><code>Pmt_Déb</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB4C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Real</code></td>
+    <td><code>Réel</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB4D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>re^θ<i>i</i></code></td>
+    <td colspan="2"><code>re^θi</code></td>
+    <td><code>0xBB4E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>a+b<i>i</i></code></td>
+    <td colspan="2"><code>a+bi</code></td>
+    <td><code>0xBB4F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ExprOn</code></td>
+    <td colspan="2"><code>ExprAff</code></td>
+    <td><code>0xBB50</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ExprOff</code></td>
+    <td colspan="2"><code>ExprNAff</code></td>
+    <td><code>0xBB51</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ClrAllLists</code></td>
+    <td colspan="2"><code>EffToutListes</code></td>
+    <td><code>0xBB52</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>GetCalc(</code></td>
+    <td colspan="2"><code>CaptVar(</code></td>
+    <td><code>0xBB53</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>DelVar</code></td>
+    <td colspan="2"><code>EffVar</code></td>
+    <td><code>0xBB54</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>Equ&#9654;String(</code></td>
+    <td><code>Equ&#9654;Chaîne(</code></td>
+    <td><code>Equ&gt;String(</code></td>
+    <td><code>Equ&gt;Chaîne(</code></td>
+    <td><code>0xBB55</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>String&#9654;Equ(</code></td>
+    <td><code>Chaîne&#9654;Equ(</code></td>
+    <td><code>String&gt;Equ(</code></td>
+    <td><code>Chaîne&gt;Equ(</code></td>
+    <td><code>0xBB56</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Clear Entries</code></td>
+    <td colspan="2"><code>Efface Entrées</code></td>
+    <td><code>0xBB57</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Select(</code></td>
+    <td colspan="2"><code>Sélect(</code></td>
+    <td><code>0xBB58</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ANOVA(</code></td>
+    <td colspan="2"><code>ANUVA(</code></td>
+    <td><code>0xBB59</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ModBoxPlot(</code></td>
+    <td colspan="2"><code>GraphBoitMoust</code></td>
+    <td><code>0xBB5A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>NormProbPlot</code></td>
+    <td colspan="2"><code>GraphProbNorm</code></td>
+    <td><code>0xBB5B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>G-T</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB64</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ZoomFit</code></td>
+    <td colspan="2"><code>ZMinMax</code></td>
+    <td><code>0xBB65</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>DiagnostiOn</code></td>
+    <td colspan="2"><code>CorrelAff</code></td>
+    <td><code>0xBB66</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>DiagnosticOff</code></td>
+    <td colspan="2"><code>CorrelNAff</code></td>
+    <td><code>0xBB67</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Archive</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB68</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>UnArchive</code></td>
+    <td colspan="2"><code>Désarchive</code></td>
+    <td><code>0xBB69</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Asm(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB6A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>AsmComp(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB6B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>AsmPrgm</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB6C</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Á</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB6E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>À</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB6F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Â</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB70</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ä</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB71</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>á</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB72</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>à</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB73</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>â</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB74</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ä</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB75</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>É</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB76</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>È</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB77</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ê</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB78</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ë</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB79</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>é</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB7A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>è</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB7B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ê</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB7C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ë</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB7D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ì</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB7F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Î</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB80</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ï</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB81</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>í</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB82</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ì</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB83</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>î</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB84</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ï</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB85</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ó</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB86</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ò</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB87</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ô</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB88</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ö</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB89</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ó</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ò</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ô</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8C</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ö</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ú</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ù</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB8F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Û</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB90</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ü</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB91</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ú</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB92</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ù</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB93</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>û</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB94</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ü</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB95</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ç</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB96</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ç</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB97</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ñ</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB98</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ñ</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB99</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>¿</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB9D</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>¡</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB9E</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>α</code></td>
+    <td colspan="2"><code>&amp;alpha;</code></td>
+    <td><code>0xBB9F</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>β</code></td>
+    <td><code>&amp;beta;</code></td>
+    <td><code>&amp;bêta;</code></td>
+    <td><code>0xBBA0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Δ</code></td>
+    <td colspan="2"><code>&amp;Delta;</code></td>
+    <td><code>0xBBA2</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>δ</code></td>
+    <td colspan="2"><code>&amp;delta;</code></td>
+    <td><code>0xBBA3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ε</code></td>
+    <td colspan="2"><code>&amp;epsilon;</code></td>
+    <td><code>0xBBA4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>λ</code></td>
+    <td colspan="2"><code>&amp;lambda;</code></td>
+    <td><code>0xBBA5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>μ</code></td>
+    <td colspan="2"><code>μ</code> or <code>µ</code> or <code>&amp;mu;</code></td>
+    <td><code>0xBBA6</code></td>
+    <td>The first letter is the greek letter mu while the second one is the micro sign</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ρ</code></td>
+    <td><code>&amp;rho;</code></td>
+    <td><code>&amp;rhô;</code></td>
+    <td><code>0xBBA8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Σ</code></td>
+    <td colspan="2"><code>&amp;Sigma;</code></td>
+    <td><code>0xBBA9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>φ</code></td>
+    <td colspan="2"><code>&amp;phi;</code></td>
+    <td><code>0xBBAB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ω</code></td>
+    <td><code>&amp;Omega;</code></td>
+    <td><code>&amp;Oméga;</code></td>
+    <td><code>0xBBAC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>a</code> to <code>k</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBB0</code> to <code>0xBBBB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>l</code> to <code>z</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBBC</code> to <code>0xBBCA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>σ</code></td>
+    <td colspan="2"><code>&amp;sigma;</code></td>
+    <td><code>0xBBCB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>τ</code></td>
+    <td colspan="2"><code>&amp;tau;</code></td>
+    <td><code>0xBBCC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Í</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBCD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Í</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBCD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>√(</code></td>
+    <td><code>√(</code> or <code>sqrt(</code></td>
+    <td><code>√(</code> or <code>racine(</code></td>
+    <td><code>0xBC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#8731;(</code></td>
+    <td><code>&#8731;(</code> or <code>cbrt(</code></td>
+    <td><code>&#8731;(</code> or <code>racine3(</code></td>
+    <td><code>0xBD</code></td>
+    <td></td>
+  </tr>
 </table>

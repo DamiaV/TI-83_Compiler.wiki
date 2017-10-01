@@ -55,7 +55,6 @@ Lists can be written as:
 
 ### Instructions
 
-*WIP*
 <table>
   <tr>
     <th colspan="2">Calculator</th>
@@ -589,7 +588,7 @@ Lists can be written as:
     <td colspan="2"><code>n</code></td>
     <td colspan="2"><code>_n</code></td>
     <td><code>0x6202</code></td>
-    <td></td>
+    <td>Variable n</td>
   </tr>
   <tr>
     <td colspan="2"><code>x&#772;</code></td>
@@ -3021,6 +3020,430 @@ Lists can be written as:
     <td><code>&#8731;(</code> or <code>cbrt(</code></td>
     <td><code>&#8731;(</code> or <code>racine3(</code></td>
     <td><code>0xBD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ln(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><i>e</i>^(</code></td>
+    <td colspan="2"><code>e^(</code></td>
+    <td><code>0xBF</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>log(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&#9192;^(</code></td>
+    <td colspan="2"><code>10^(</code></td>
+    <td><code>0xC1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>sin(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC2</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Arcsin(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>cos(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Arccos(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>tan(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC6</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Arctan(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC7</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>sinh(</code></td>
+    <td><code>sh(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Arcsinh(</code></td>
+    <td><code>Argsh(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xC9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>cosh(</code></td>
+    <td><code>ch(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Arccosh(</code></td>
+    <td><code>Argch(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>tanh(</code></td>
+    <td><code>th(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Arctanh(</code></td>
+    <td><code>Argth(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>If</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCE</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Then</code></td>
+    <td colspan="2"></td>
+    <td><code>0xCF</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Else</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD0</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>While</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD1</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Repeat</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD2</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>For(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>End</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Return</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Lbl</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD6</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Goto</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD7</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Pause</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD8</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Stop</code></td>
+    <td colspan="2"></td>
+    <td><code>0xD9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>IS&gt;(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>DS&lt;(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Input</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDC</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Prompt</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDD</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Disp</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDE</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>DispGraph</code></td>
+    <td><code>AffGraph</code></td>
+    <td colspan="2"></td>
+    <td><code>0xDF</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Output(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ClrHome</code></td>
+    <td><code>EffEcr</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Fill(</code></td>
+    <td><code>Remplir(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE2</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>SortA(</code></td>
+    <td><code>Tricroi(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>SortD(</code></td>
+    <td><code>TriDécroi(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>DispTable</code></td>
+    <td><code>AffTable</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Menu(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE6</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Send(</code></td>
+    <td><code>Envoi(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE7</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Get(</code></td>
+    <td><code>Capt(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>PlotsOn</code></td>
+    <td><code>GraphAff</code></td>
+    <td colspan="2"></td>
+    <td><code>0xE9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>PlotsOff</code></td>
+    <td><code>GraphNAff</code></td>
+    <td colspan="2"></td>
+    <td><code>0xEA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ʟ</code></td>
+    <td><code>&amp;list;</code></td>
+    <td><code>&amp;liste;</code></td>
+    <td><code>0xEB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Plot1(</code></td>
+    <td><code>Graph1(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xEC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Plot2(</code></td>
+    <td><code>Graph2(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xED</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Plot3(</code></td>
+    <td><code>Graph3(</code></td>
+    <td colspan="2"></td>
+    <td><code>0xEE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>^</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sup>x</sup>√(</code></td>
+    <td><code>xrt(</code></td>
+    <td><code>racinex(</code></td>
+    <td><code>0xF1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>1-Var Stats</code></td>
+    <td><code>Stats 1-Var</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF2</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>2-Var Stats</code></td>
+    <td><code>Stats 2-Var</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF3</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>LinReg(a+bx)</code></td>
+    <td><code>RegLin(a+bx)</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF4</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>ExpReg</code></td>
+    <td><code>RegExp</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF5</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>LnReg</code></td>
+    <td><code>RegLn</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF6</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>PwrReg</code></td>
+    <td><code>RegPuiss</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF7</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Med-Med</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>QuadReg</code></td>
+    <td><code>RegQuad</code></td>
+    <td colspan="2"></td>
+    <td><code>0xF9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ClrList</code></td>
+    <td><code>EffListe</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFA</code></td>
+    <td>Don't forget the space at the end</td>
+  </tr>
+  <tr>
+    <td><code>ClrTable</code></td>
+    <td><code>EffTable</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Histogram</code></td>
+    <td><code>Histogramme</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>xyLine</code></td>
+    <td><code>Polygone</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Scatter</code></td>
+    <td><code>Nuage</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>LinReg(ax+b)</code></td>
+    <td><code>RegLin(ax+b)</code></td>
+    <td colspan="2"></td>
+    <td><code>0xFF</code></td>
     <td></td>
   </tr>
 </table>

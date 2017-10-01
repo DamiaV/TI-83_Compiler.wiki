@@ -25,7 +25,7 @@ Contents:
   <tr><td><code>σ</code></td><td><code>&amp;sigma;</code></td><td></td></tr>
   <tr><td><code>τ</code></td><td><code>&amp;tau;</code></td><td></td></tr>
   <tr><td><code>ϕ</code></td><td><code>&amp;phi;</code></td><td></td></tr>
-  <tr><td><i><code>χ</code></i></td><td><i><code>&amp;chi;</code></i></td><td><i>Coming v1.2</i></td></tr>
+  <tr><td><code>χ</code></td><td><code>&amp;chi;</code></td><td></td></tr>
   <tr><td><code>Ω</code></td><td><code>&amp;Omega;</code> or <code>&amp;Oméga;</code></td><td></td></tr>
   <tr><td><code>Ϝ</code></td><td><code>&amp;digamma;</code> or <code>&amp;F;</code></td><td></td></tr>
   <tr><td><code><sup>r</sup></code>*</td><td><code>&amp;exponr;</code> or <code>&amp;exposr;</code></td><td></td></tr>

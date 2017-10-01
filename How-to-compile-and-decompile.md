@@ -16,11 +16,12 @@ Run the following command:
 The file to decompile must be a `.8xp` file.
 
 Run the following command:
-`java -jar <compiler_name>.jar -f <path> -u <lang>`
+`java -jar <compiler_name>.jar -f <path> -u <lang> -i <indent>`
 
 **Parameters:**
 - `-f <path>` tells that the file to decompile is found at `<path>`
 - `-u <lang>` indicates the language for the decompiled source file
+- `-i <indent>` specifies the indent size (number of spaces)
 
 **Values for `<lang>`**
 

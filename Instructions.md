@@ -2103,7 +2103,8 @@ Lists can be written as:
   <tr>
     <td><code>Ϝcdf(</code></td>
     <td><code>ϜFRép(</code></td>
-    <td colspan="2"></td>
+    <td><code>Fcdf(</code></td>
+    <td><code>FFRép(</code></td>
     <td><code>0xBB14</code></td>
     <td></td>
   </tr>
@@ -2173,7 +2174,8 @@ Lists can be written as:
   <tr>
     <td><code>Ϝpdf(</code></td>
     <td><code>ϜFdp(</code></td>
-    <td colspan="2"></td>
+    <td><code>Fpdf(</code></td>
+    <td><code>FFdp(</code></td>
     <td><code>0xBB1E</code></td>
     <td></td>
   </tr>
@@ -2353,7 +2355,8 @@ Lists can be written as:
   <tr>
     <td><code>ShadeϜ(</code></td>
     <td><code>OmbreϜ(</code></td>
-    <td colspan="2"></td>
+    <td><code>ShadeF(</code></td>
+    <td><code>OmbreF(</code></td>
     <td><code>0xBB38</code></td>
     <td></td>
   </tr>
@@ -2449,8 +2452,8 @@ Lists can be written as:
     <td>Don't forget the space at the end</td>
   </tr>
   <tr>
-    <td><code>2-SampϜTest</code></td>
-    <td><code>2-CompϜTest</code></td>
+    <td><code>2-SampFTest</code></td>
+    <td><code>2-CompFTest</code></td>
     <td colspan="2"></td>
     <td><code>0xBB47</code></td>
     <td>Don't forget the space at the end</td>

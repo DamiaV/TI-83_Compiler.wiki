@@ -3346,9 +3346,9 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code><sup>x</sup>√(</code></td>
-    <td><code>xrt(</code></td>
-    <td><code>racinex(</code></td>
+    <td colspan="2"><code><sup>x</sup>√</code></td>
+    <td><code>&amp;xrt;</code></td>
+    <td><code>&amp;racinex;</code></td>
     <td><code>0xF1</code></td>
     <td></td>
   </tr>

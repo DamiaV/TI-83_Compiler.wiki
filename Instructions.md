@@ -2389,8 +2389,9 @@ Lists can be written as:
     <td>Don't forget the space at the end</td>
   </tr>
   <tr>
-    <td colspan="2"><code>2-SampZTest(</code></td>
-    <td colspan="2"><code>2-CompZTest(</code></td>
+    <td><code>2-SampZTest(</code></td>
+    <td><code>2-CompZTest(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB3D</code></td>
     <td></td>
   </tr>
@@ -2513,32 +2514,37 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ExprOn</code></td>
-    <td colspan="2"><code>ExprAff</code></td>
+    <td><code>ExprOn</code></td>
+    <td><code>ExprAff</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB50</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ExprOff</code></td>
-    <td colspan="2"><code>ExprNAff</code></td>
+    <td><code>ExprOff</code></td>
+    <td><code>ExprNAff</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB51</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ClrAllLists</code></td>
-    <td colspan="2"><code>EffToutListes</code></td>
+    <td><code>ClrAllLists</code></td>
+    <td><code>EffToutListes</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB52</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>GetCalc(</code></td>
-    <td colspan="2"><code>CaptVar(</code></td>
+    <td><code>GetCalc(</code></td>
+    <td><code>CaptVar(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB53</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>DelVar</code></td>
-    <td colspan="2"><code>EffVar</code></td>
+    <td><code>DelVar</code></td>
+    <td><code>EffVar</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB54</code></td>
     <td>Don't forget the space at the end</td>
   </tr>
@@ -2559,32 +2565,37 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Clear Entries</code></td>
-    <td colspan="2"><code>Efface Entrées</code></td>
+    <td><code>Clear Entries</code></td>
+    <td><code>Efface Entrées</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB57</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Select(</code></td>
-    <td colspan="2"><code>Sélect(</code></td>
+    <td><code>Select(</code></td>
+    <td><code>Sélect(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB58</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ANOVA(</code></td>
-    <td colspan="2"><code>ANUVA(</code></td>
+    <td><code>ANOVA(</code></td>
+    <td><code>ANUVA(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB59</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ModBoxPlot(</code></td>
-    <td colspan="2"><code>GraphBoitMoust</code></td>
+    <td><code>ModBoxPlot(</code></td>
+    <td><code>GraphBoitMoust</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB5A</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>NormProbPlot</code></td>
-    <td colspan="2"><code>GraphProbNorm</code></td>
+    <td><code>NormProbPlot</code></td>
+    <td><code>GraphProbNorm</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB5B</code></td>
     <td></td>
   </tr>
@@ -2595,20 +2606,23 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>ZoomFit</code></td>
-    <td colspan="2"><code>ZMinMax</code></td>
+    <td><code>ZoomFit</code></td>
+    <td><code>ZMinMax</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB65</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>DiagnostiOn</code></td>
-    <td colspan="2"><code>CorrelAff</code></td>
+    <td><code>DiagnostiOn</code></td>
+    <td><code>CorrelAff</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB66</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>DiagnosticOff</code></td>
-    <td colspan="2"><code>CorrelNAff</code></td>
+    <td><code>DiagnosticOff</code></td>
+    <td><code>CorrelNAff</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB67</code></td>
     <td></td>
   </tr>
@@ -2619,8 +2633,9 @@ Lists can be written as:
     <td>Don't forget the space at the end</td>
   </tr>
   <tr>
-    <td colspan="2"><code>UnArchive</code></td>
-    <td colspan="2"><code>Désarchive</code></td>
+    <td><code>UnArchive</code></td>
+    <td><code>Désarchive</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB69</code></td>
     <td>Don't forget the space at the end</td>
   </tr>

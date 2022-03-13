@@ -1,57 +1,580 @@
 The following table shows all available calculator instructions.
 
 Contents:
-- [Special characters](#special-characters)
+
+- [Character Alternatives](#character-alternatives)
 - [Instructions](#instructions)
 
-### Special characters
+### Character Alternatives
 
-**character cannot be used directly, alternative must be used instead*
+The table below shows all available alternatives for some characters.
 <table>
-  <tr><th>Character</th><th>Alternative</th><th>Note</th></tr>
-  <tr><td><code>ʟ</code></td><td><code>&amp;list;</code> or <code>&amp;liste;</code></td><td></td></tr>
-  <tr><td><code>ᴇ</code></td><td><code>&amp;expon;</code> or <code>&amp;expos;</code></td><td></td></tr>
-  <tr><td><code>α</code></td><td><code>&amp;alpha;</code></td><td></td></tr>
-  <tr><td><code>β</code></td><td><code>&amp;beta;</code> or <code>&amp;bêta;</code></td><td></td></tr>
-  <tr><td><code>Δ</code></td><td><code>&amp;Delta;</code></td><td></td></tr>
-  <tr><td><code>δ</code></td><td><code>&amp;delta;</code></td><td></td></tr>
-  <tr><td><code>ε</code></td><td><code>&amp;epsilon;</code></td><td></td></tr>
-  <tr><td><code>θ</code></td><td><code>&amp;theta;</code> or <code>&amp;thêta;</code></td><td></td></tr>
-  <tr><td><code>λ</code></td><td><code>&amp;lambda;</code></td><td></td></tr>
-  <tr><td><code>μ</code></td><td><code>&amp;mu;</code> or <code>µ</code></td><td>The alternative µ is the ASCII micro symbol</td></tr>
-  <tr><td><code>π</code></td><td><code>&amp;pi;</code></td><td></td></tr>
-  <tr><td><code>ρ</code></td><td><code>&amp;rho;</code> or <code>&amp;rhô;</code></td><td></td></tr>
-  <tr><td><code>Σ</code></td><td><code>&amp;Sigma;</code></td><td></td></tr>
-  <tr><td><code>σ</code></td><td><code>&amp;sigma;</code></td><td></td></tr>
-  <tr><td><code>τ</code></td><td><code>&amp;tau;</code></td><td></td></tr>
-  <tr><td><code>ϕ</code></td><td><code>&amp;phi;</code></td><td></td></tr>
-  <tr><td><code>χ</code></td><td><code>&amp;chi;</code></td><td></td></tr>
-  <tr><td><code>Ω</code></td><td><code>&amp;Omega;</code> or <code>&amp;Oméga;</code></td><td></td></tr>
-  <tr><td><code>Ϝ</code></td><td><code>&amp;digamma;</code> or <code>&amp;F;</code></td><td></td></tr>
-  <tr><td><code><sup>r</sup></code>*</td><td><code>&amp;exponr;</code> or <code>&amp;exposr;</code></td><td></td></tr>
-  <tr><td><code><sup>T</sup></code>*</td><td><code>&amp;transpose;</code> or <code>&amp;transposée;</code></td><td></td></tr>
-  <tr><td><code>²</code></td><td><code>^(2)</code></td><td></td></tr>
-  <tr><td><code>³</code></td><td><code>^(3)</code></td><td></td></tr>
-  <tr><td><code>⁻¹</code></td><td><code>^(-1)</code> or <code>^(_-1)</code></td><td></td></tr>
-  <tr><td><code>x&#772;</code>*</td><td><code>&amp;xmean;</code> or <code>&amp;xmoy;</code></td><td></td></tr>
-  <tr><td><code>y&#772;</code>*</td><td><code>&amp;ymean;</code> or <code>&amp;ymoy;</code></td><td></td></tr>
-  <tr><td><code>p&#770;</code>*</td><td><code>&amp;pcirc;</code></td><td></td></tr>
-  <tr><td><code>p&#770;<sub>1</sub></code>*</td><td><code>&amp;pcirc1;</code></td><td></td></tr>
-  <tr><td><code>p&#770;<sub>2</sub></code>*</td><td><code>&amp;pcirc2;</code></td><td></td></tr>
-  <tr><td><code>x&#772;<sub>1</sub></code>*</td><td><code>&amp;xmean1;</code> or <code>&amp;xmoy1;</code></td><td></td></tr>
-  <tr><td><code>x&#772;<sub>2</sub></code>*</td><td><code>&amp;xmean2;</code> or <code>&amp;xmoy2;</code></td><td></td></tr>
-  <tr><td><code><b>N</b></code>*</td><td><code>&amp;N;</code></td><td></td></tr>
-  <tr><td><code>&#9723;</code>*</td><td><code>&amp;square;</code> or <code>&amp;carré;</code></td><td>Square plot pointer</td></tr>
-  <tr><td><code>+</code>*</td><td><code>&amp;cross;</code> or <code>&amp;croix;</code></td><td>Cross plot pointer</td></tr>
-  <tr><td><code>·</code></td><td><code>&amp;dot;</code> or <code>&amp;point;</code></td><td>Pixel plot pointer</td></tr>
+  <tr>
+    <th>Character</th>
+    <th>Alternative</th>
+    <th>Note</th>
+  </tr>
+  <tr>
+    <td><code>≤</code></td>
+    <td><code>&lt;=</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>≥</code></td>
+    <td><code>&gt;=</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>≠</code></td>
+    <td><code>!=</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code><sup>-1</sup></code></td>
+    <td><code>^(-1)</code> or <code>^(_-1)</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code><sup>2</sup></code></td>
+    <td><code>^(2)</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code><sup>3</sup></code></td>
+    <td><code>^(3)</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ᴇ</code></td>
+    <td><code>&amp;E;</code></td>
+    <td>Exponent character</td>
+  </tr>
+  <tr>
+    <td><code>ʟ</code></td>
+    <td><code>&amp;L;</code></td>
+    <td>Lists prefix</td>
+  </tr>
+  <tr>
+    <td><code>ᵀ</code></td>
+    <td><code>&amp;T;</code></td>
+    <td>Matrix transpose operator</td>
+  </tr>
+  <tr>
+    <td><code>◻</code></td>
+    <td><code>&amp;square;</code></td>
+    <td>Square plot pointer</td>
+  </tr>
+  <tr>
+    <td><code>✛</code></td>
+    <td><code>&amp;cross;</code></td>
+    <td>Cross plot pointer</td>
+  </tr>
+  <tr>
+    <td><code>·</code></td>
+    <td><code>&amp;dot;</code></td>
+    <td>Pixel plot pointer</td>
+  </tr>
+  <tr>
+    <td><code>α</code></td>
+    <td><code>&amp;alpha;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>β</code></td>
+    <td><code>&amp;beta;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Δ</code></td>
+    <td><code>&amp;Delta;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>δ</code></td>
+    <td><code>&amp;delta;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ε</code></td>
+    <td><code>&amp;epsilon;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>θ</code></td>
+    <td><code>&amp;theta;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>λ</code></td>
+    <td><code>&amp;lambda;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>μ</code></td>
+    <td><code>&amp;mu;</code> or <code>µ</code></td>
+    <td>The alternative µ is the ASCII micro symbol</td>
+  </tr>
+  <tr>
+    <td><code>π</code></td>
+    <td><code>&amp;pi;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ρ</code></td>
+    <td><code>&amp;rho;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Σ</code></td>
+    <td><code>&amp;Sigma;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>σ</code></td>
+    <td><code>&amp;sigma;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>τ</code></td>
+    <td><code>&amp;tau;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>φ</code></td>
+    <td><code>&amp;phi;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>χ</code></td>
+    <td><code>&amp;chi;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ω</code></td>
+    <td><code>&amp;Omega;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Á</code></td>
+    <td><code>&amp;Aacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>À</code></td>
+    <td><code>&amp;Agrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Â</code></td>
+    <td><code>&amp;Acirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ä</code></td>
+    <td><code>&amp;Adiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>á</code></td>
+    <td><code>&amp;aacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>à</code></td>
+    <td><code>&amp;agrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>â</code></td>
+    <td><code>&amp;acirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ä</code></td>
+    <td><code>&amp;adiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ç</code></td>
+    <td><code>&amp;Ccedilla;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ç</code></td>
+    <td><code>&amp;ccedilla;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>É</code></td>
+    <td><code>&amp;Eacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>È</code></td>
+    <td><code>&amp;Egrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ê</code></td>
+    <td><code>&amp;Ecirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ë</code></td>
+    <td><code>&amp;Ediaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>é</code></td>
+    <td><code>&amp;eacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>è</code></td>
+    <td><code>&amp;egrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ê</code></td>
+    <td><code>&amp;ecirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ë</code></td>
+    <td><code>&amp;ediaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Í</code></td>
+    <td><code>&amp;Iacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ì</code></td>
+    <td><code>&amp;Igrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Î</code></td>
+    <td><code>&amp;Icirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ï</code></td>
+    <td><code>&amp;Idiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>í</code></td>
+    <td><code>&amp;iacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ì</code></td>
+    <td><code>&amp;igrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>î</code></td>
+    <td><code>&amp;icirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ï</code></td>
+    <td><code>&amp;idiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ñ</code></td>
+    <td><code>&amp;Ntilde;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ñ</code></td>
+    <td><code>&amp;ntilde;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ó</code></td>
+    <td><code>&amp;Oacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ò</code></td>
+    <td><code>&amp;Ograve;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ô</code></td>
+    <td><code>&amp;Ocirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ö</code></td>
+    <td><code>&amp;Odiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ó</code></td>
+    <td><code>&amp;oacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ò</code></td>
+    <td><code>&amp;ograve;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ô</code></td>
+    <td><code>&amp;ocirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ö</code></td>
+    <td><code>&amp;odiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>p̂</code></td>
+    <td><code>&amp;pcirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ú</code></td>
+    <td><code>&amp;Uacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ù</code></td>
+    <td><code>&amp;Ugrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Û</code></td>
+    <td><code>&amp;Ucirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>Ü</code></td>
+    <td><code>&amp;Udiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ú</code></td>
+    <td><code>&amp;uacute;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ù</code></td>
+    <td><code>&amp;ugrave;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>û</code></td>
+    <td><code>&amp;ucirc;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ü</code></td>
+    <td><code>&amp;udiaeresis;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>x̄</code></td>
+    <td><code>&amp;xbar;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ȳ</code></td>
+    <td><code>&amp;ybar;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>ß</code></td>
+    <td><code>&amp;ss;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>𝖺</code></td>
+    <td><code>&amp;vara;</code></td>
+    <td>Variable a</td>
+  </tr>
+  <tr>
+    <td><code>𝖻</code></td>
+    <td><code>&amp;varb;</code></td>
+    <td>Variable b</td>
+  </tr>
+  <tr>
+    <td><code>𝖼</code></td>
+    <td><code>&amp;varc;</code></td>
+    <td>Variable c</td>
+  </tr>
+  <tr>
+    <td><code>𝖽</code></td>
+    <td><code>&amp;vard;</code></td>
+    <td>Variable d</td>
+  </tr>
+  <tr>
+    <td><code>𝖾</code></td>
+    <td><code>&amp;vare;</code></td>
+    <td>Variable e</td>
+  </tr>
+  <tr>
+    <td><code>𝑒</code></td>
+    <td><code>&amp;exp;</code></td>
+    <td>Euler’s constant</td>
+  </tr>
+  <tr>
+    <td><code>𝙵</code></td>
+    <td><code>&amp;F;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>𝑖</code></td>
+    <td><code>&amp;imag;</code></td>
+    <td>Imaginary number</td>
+  </tr>
+  <tr>
+    <td><code>𝗇</code></td>
+    <td><code>&amp;varn;</code></td>
+    <td>Variable n</td>
+  </tr>
+  <tr>
+    <td><code>𝑛</code></td>
+    <td><code>&amp;n;</code></td>
+    <td>Italicized n</td>
+  </tr>
+  <tr>
+    <td><code>𝐍</code></td>
+    <td><code>&amp;N;</code></td>
+    <td>Bold N</td>
+  </tr>
+  <tr>
+    <td><code>𝗉</code></td>
+    <td><code>&amp;varp;</code></td>
+    <td>Variable p</td>
+  </tr>
+  <tr>
+    <td><code>𝗋</code></td>
+    <td><code>&amp;varr;</code></td>
+    <td>Variable r</td>
+  </tr>
+  <tr>
+    <td><code>𝗌</code></td>
+    <td><code>&amp;vars;</code></td>
+    <td>Variable s</td>
+  </tr>
+  <tr>
+    <td><code>𝗍</code></td>
+    <td><code>&amp;vart;</code></td>
+    <td>Variable t</td>
+  </tr>
+  <tr>
+    <td><code>𝗎</code></td>
+    <td><code>&amp;varu;</code></td>
+    <td>Variable u</td>
+  </tr>
+  <tr>
+    <td><code>𝗏</code></td>
+    <td><code>&amp;varv;</code></td>
+    <td>Variable v</td>
+  </tr>
+  <tr>
+    <td><code>𝗐</code></td>
+    <td><code>&amp;varw;</code></td>
+    <td>Variable w</td>
+  </tr>
+  <tr>
+    <td><code>𝗓</code></td>
+    <td><code>&amp;varz;</code></td>
+    <td>Variable z</td>
+  </tr>
+  <tr>
+    <td><code>´</code></td>
+    <td><code>&amp;acute;</code></td>
+    <td>Acute accent</td>
+  </tr>
+  <tr>
+    <td><code>`</code></td>
+    <td><code>&amp;grave;</code></td>
+    <td>Grave accent</td>
+  </tr>
+  <tr>
+    <td><code>¨</code></td>
+    <td><code>&amp;diaeresis;</code></td>
+    <td>Diaeresis</td>
+  </tr>
+  <tr>
+    <td><code>¿</code></td>
+    <td><code>&amp;invertedqmark;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>¡</code></td>
+    <td><code>&amp;invertedexclp;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>←</code></td>
+    <td><code>&amp;larrow;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>→</code></td>
+    <td><code>&amp;rarrow;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>↑</code></td>
+    <td><code>&amp;uarrow;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>↓</code></td>
+    <td><code>&amp;darrow;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>⬆</code></td>
+    <td><code>&amp;bolduarrow;</code></td>
+    <td>Bold upwards arrow</td>
+  </tr>
+  <tr>
+    <td><code>⬇</code></td>
+    <td><code>&amp;bolddarrow;</code></td>
+    <td>Bold downwards arrow</td>
+  </tr>
+  <tr>
+    <td><code>∠</code></td>
+    <td><code>&amp;angle;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>∫</code></td>
+    <td><code>&amp;int;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>√</code></td>
+    <td><code>&amp;sqrt;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>∛</code></td>
+    <td><code>&amp;cbrt;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>×</code></td>
+    <td><code>&amp;times;</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><code>₀</code> to <code>₁₀</code></td>
+    <td><code>&amp;sub0;</code> to <code>&amp;sub10;</code></td>
+    <td></td>
+  </tr>
 </table>
-
-Instructions like `Zθmax` can be written with alternative characters (`Z&theta;max`).
-
-Lists can be written as:
-- `ʟLIST`
-- `&list;LIST` or `&liste;LIST`
-- `listLIST` or `listeLIST`
 
 ### Instructions
 
@@ -69,19 +592,19 @@ Lists can be written as:
     <th>French</th>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;DMS</code></td>
+    <td colspan="2"><code>▶DMS</code></td>
     <td colspan="2"><code>&gt;DMS</code></td>
     <td><code>0x01</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;Dec</code></td>
+    <td colspan="2"><code>▶Dec</code></td>
     <td colspan="2"><code>&gt;Dec</code></td>
     <td><code>0x02</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;Frac</code></td>
+    <td colspan="2"><code>▶Frac</code></td>
     <td colspan="2"><code>&gt;Frac</code></td>
     <td><code>0x03</code></td>
     <td></td>
@@ -90,7 +613,7 @@ Lists can be written as:
     <td colspan="2"><code>→</code></td>
     <td colspan="2"><code>-&gt;</code></td>
     <td><code>0x04</code></td>
-    <td></td>
+    <td>Store operator</td>
   </tr>
   <tr>
     <td><code>BoxPlot</code></td>
@@ -125,8 +648,7 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code><sup>r</sup></code></td>
-    <td><code>&amp;exponr;</code></td>
-    <td><code>&amp;exposr;</code></td>
+    <td colspan="2"><code>&amp;rexpon;</code></td>
     <td><code>0x0A</code></td>
     <td></td>
   </tr>
@@ -137,27 +659,26 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code><sup>-1</sup></code></td>
     <td colspan="2"><code>⁻¹</code></td>
-    <td colspan="2"><code>⁻¹</code> or <code>^(-1)</code> or <code>^(_-1)</code></td>
     <td><code>0x0C</code></td>
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code><sup>2</sup></code></td>
     <td colspan="2"><code>²</code></td>
-    <td colspan="2"><code>²</code> or <code>^(2)</code></td>
     <td><code>0x0D</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code><sup>T</sup></code></td>
-    <td><code>&amp;transpose;</code></td>
-    <td><code>&amp;transposée;</code></td>
+    <td colspan="2"><code>ᵀ</code></td>
     <td><code>0x0E</code></td>
-    <td></td>
+    <td>Matrix transpose operator (U+1D40)</td>
   </tr>
   <tr>
+    <td colspan="2"><code><sup>3</sup></code></td>
     <td colspan="2"><code>³</code></td>
-    <td colspan="2"><code>³</code> or <code>^(3)</code></td>
     <td><code>0x0F</code></td>
     <td></td>
   </tr>
@@ -234,25 +755,25 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>R&#9654;Pr(</code></td>
+    <td colspan="2"><code>R▶Pr(</code></td>
     <td colspan="2"><code>R&gt;Pr(</code></td>
     <td><code>0x1B</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>R&#9654;Pθ(</code></td>
+    <td colspan="2"><code>R▶Pθ(</code></td>
     <td colspan="2"><code>R&gt;Pθ(</code></td>
     <td><code>0xC</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>P&#9654;Rx(</code></td>
+    <td colspan="2"><code>P▶Rx(</code></td>
     <td colspan="2"><code>P&gt;Rx(</code></td>
     <td><code>0x1D</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>P&#9654;Ry(</code></td>
+    <td colspan="2"><code>P▶Ry(</code></td>
     <td colspan="2"><code>P&gt;Ry(</code></td>
     <td><code>0x1E</code></td>
     <td></td>
@@ -340,9 +861,9 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code><i>i</i></code></td>
-    <td colspan="2"><code>i_</code></td>
+    <td colspan="2"><code>𝑖</code></td>
     <td><code>0x2C</code></td>
-    <td>Imaginary number</td>
+    <td>Imaginary number (U+1D456)</td>
   </tr>
   <tr>
     <td colspan="2"><code>!</code></td>
@@ -377,25 +898,24 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code><small>E</small></code></td>
     <td colspan="2"><code>ᴇ</code></td>
-    <td><code>ᴇ</code> or <code>&amp;expon;</code></td>
-    <td><code>ᴇ</code> or <code>&amp;expos;</code></td>
     <td><code>0x3B</code></td>
-    <td></td>
+    <td>Exponent operator (U+1D07)</td>
   </tr>
   <tr>
     <td><code>or</code></td>
     <td><code>ou</code></td>
     <td colspan="2"></td>
     <td><code>0x3C</code></td>
-    <td>Don't forget spaces before and after</td>
+    <td>Don’t forget spaces before and after</td>
   </tr>
   <tr>
     <td><code>xor</code></td>
     <td><code>ouExcl</code></td>
     <td colspan="2"></td>
     <td><code>0x3D</code></td>
-    <td>Don't forget spaces before and after</td>
+    <td>Don’t forget spaces before and after</td>
   </tr>
   <tr>
     <td colspan="2"><code>:</code></td>
@@ -408,7 +928,7 @@ Lists can be written as:
     <td><code>et</code></td>
     <td colspan="2"></td>
     <td><code>0x40</code></td>
-    <td>Don't forget spaces before and after</td>
+    <td>Don’t forget spaces before and after</td>
   </tr>
   <tr>
     <td colspan="2"><code>A</code> to <code>Z</code></td>
@@ -418,8 +938,7 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>θ</code></td>
-    <td><code>θ</code> or <code>&amp;theta;</code></td>
-    <td><code>θ</code> or <code>&amp;thêta;</code></td>
+    <td colspan="2"></td>
     <td><code>0x5B</code></td>
     <td></td>
   </tr>
@@ -527,21 +1046,21 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>u</code></td>
-    <td colspan="2"><code>_u</code></td>
+    <td colspan="2"><code>𝗎</code></td>
     <td><code>0x5E80</code></td>
-    <td>Sequence variable</td>
+    <td>Variable u (U+1D5CE)</td>
   </tr>
   <tr>
     <td colspan="2"><code>v</code></td>
-    <td colspan="2"><code>_v</code></td>
+    <td colspan="2"><code>𝗏</code></td>
     <td><code>0x5E81</code></td>
-    <td>Sequence variable</td>
+    <td>Variable v (U+1D5EF)</td>
   </tr>
   <tr>
     <td colspan="2"><code>w</code></td>
-    <td colspan="2"><code>_w</code></td>
+    <td colspan="2"><code>𝗐</code></td>
     <td><code>0x5E82</code></td>
-    <td>Sequence variable</td>
+    <td>Variable w (U+1D5D0)</td>
   </tr>
   <tr>
     <td colspan="2"><code>prgm</code></td>
@@ -586,14 +1105,13 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>n</code></td>
-    <td colspan="2"><code>_n</code></td>
+    <td colspan="2"><code>𝗇</code></td>
     <td><code>0x6202</code></td>
-    <td>Variable n</td>
+    <td>Variable n (U+1D5C7)</td>
   </tr>
   <tr>
-    <td colspan="2"><code>x&#772;</code></td>
-    <td><code>&amp;xmean;</code></td>
-    <td><code>&amp;xmoy;</code></td>
+    <td colspan="2"><code>x̄</code></td>
+    <td colspan="2"></td>
     <td><code>0x6203</code></td>
     <td></td>
   </tr>
@@ -604,8 +1122,8 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>Σx<sup>2</sup></code></td>
     <td colspan="2"><code>Σx²</code></td>
-    <td colspan="2"></td>
     <td><code>0x6205</code></td>
     <td></td>
   </tr>
@@ -646,9 +1164,8 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>y&#772;</code></td>
-    <td><code>&amp;ymean;</code></td>
-    <td><code>&amp;ymoy;</code></td>
+    <td colspan="2"><code>ȳ</code></td>
+    <td colspan="2"></td>
     <td><code>0x620C</code></td>
     <td></td>
   </tr>
@@ -659,8 +1176,8 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>Σy<sup>2</sup></code></td>
     <td colspan="2"><code>Σy²</code></td>
-    <td colspan="2"></td>
     <td><code>0x620E</code></td>
     <td></td>
   </tr>
@@ -684,9 +1201,9 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>r</code></td>
-    <td colspan="2"><code>_r</code></td>
+    <td colspan="2"><code>𝗋</code></td>
     <td><code>0x6212</code></td>
-    <td>Variable r</td>
+    <td>Variable r (U+1D5CB)</td>
   </tr>
   <tr>
     <td colspan="2"><code>Med</code></td>
@@ -708,33 +1225,33 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>a</code></td>
-    <td colspan="2"><code>_a</code></td>
+    <td colspan="2"><code>𝖺</code></td>
     <td><code>0x6216</code></td>
-    <td>Variable a</td>
+    <td>Variable a (U+1D5BA)</td>
   </tr>
   <tr>
     <td colspan="2"><code>b</code></td>
-    <td colspan="2"><code>_b</code></td>
+    <td colspan="2"><code>𝖻</code></td>
     <td><code>0x6217</code></td>
-    <td>Variable b</td>
+    <td>Variable b (U+1D5BB)</td>
   </tr>
   <tr>
     <td colspan="2"><code>c</code></td>
-    <td colspan="2"><code>_c</code></td>
+    <td colspan="2"><code>𝖼</code></td>
     <td><code>0x6218</code></td>
-    <td>Variable c</td>
+    <td>Variable c (U+1D5BC)</td>
   </tr>
   <tr>
     <td colspan="2"><code>d</code></td>
-    <td colspan="2"><code>_d</code></td>
+    <td colspan="2"><code>𝖽</code></td>
     <td><code>0x6219</code></td>
-    <td>Variable d</td>
+    <td>Variable d (U+1D5BD)</td>
   </tr>
   <tr>
     <td colspan="2"><code>e</code></td>
-    <td colspan="2"><code>_e</code></td>
+    <td colspan="2"><code>𝖾</code></td>
     <td><code>0x621A</code></td>
-    <td>Variable e</td>
+    <td>Variable e (U+1D5BE)</td>
   </tr>
   <tr>
     <td colspan="2"><code>x<sub>1</sub></code></td>
@@ -774,68 +1291,67 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code><i>n</i></code></td>
-    <td colspan="2"><code>n_</code></td>
+    <td colspan="2"><code>𝑛</code></td>
     <td><code>0x6221</code></td>
-    <td></td>
+    <td>Italicized n (U+1D45B)</td>
   </tr>
   <tr>
     <td colspan="2"><code>p</code></td>
-    <td colspan="2"><code>_p</code></td>
+    <td colspan="2"><code>𝗉</code></td>
     <td><code>0x6222</code></td>
-    <td>Variable p</td>
+    <td>Variable p (U+1D5C9)</td>
   </tr>
   <tr>
     <td colspan="2"><code>z</code></td>
-    <td colspan="2"><code>_z</code></td>
+    <td colspan="2"><code>𝗓</code></td>
     <td><code>0x6223</code></td>
-    <td>Variable z</td>
+    <td>Variable z (U+1D5D3)</td>
   </tr>
   <tr>
     <td colspan="2"><code>t</code></td>
-    <td colspan="2"><code>_t</code></td>
+    <td colspan="2"><code>𝗍</code></td>
     <td><code>0x6224</code></td>
-    <td>Variable t</td>
+    <td>Variable t (U+1D5CD)</td>
   </tr>
   <tr>
+    <td colspan="2"><code>χ<sup>2</sup></code></td>
     <td colspan="2"><code>χ²</code></td>
-    <td colspan="2"></td>
     <td><code>0x6225</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>Ϝ</code></td>
-    <td colspan="2"><code>&amp;digamma;</code> or <code>&amp;F;</code></td>
+    <td colspan="2"><code>𝙵</code></td>
     <td><code>0x6226</code></td>
-    <td>Digamma</td>
+    <td>(U+1D675)</td>
   </tr>
   <tr>
     <td colspan="2"><code>df</code></td>
-    <td colspan="2"></td>
+    <td colspan="2"><code>&amp;vardf;</code></td>
     <td><code>0x6227</code></td>
-    <td></td>
+    <td>Variable df</td>
   </tr>
   <tr>
-    <td colspan="2"><code>p&#770;</code></td>
-    <td colspan="2"><code>&amp;pcirc;</code></td>
+    <td colspan="2"><code>p̂</code></td>
+    <td colspan="2"></td>
     <td><code>0x6228</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>p&#770;<sub>1</sub></code></td>
-    <td colspan="2"><code>&amp;pcirc1;</code></td>
+    <td colspan="2"><code>p̂<sub>1</sub></code></td>
+    <td colspan="2"><code>p̂1</code></td>
     <td><code>0x6229</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>p&#770;<sub>2</sub></code></td>
-    <td colspan="2"><code>&amp;pcirc2;</code></td>
+    <td colspan="2"><code>p̂<sub>2</sub></code></td>
+    <td colspan="2"><code>p̂2</code></td>
     <td><code>0x622A</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>x&#772;<sub>1</sub></code></td>
-    <td><code>&amp;xmean1;</code></td>
-    <td><code>&amp;xmoy1;</code></td>
+    <td colspan="2"><code>x̄<sub>1</sub></code></td>
+    <td colspan="2"><code>x̄1</code></td>
     <td><code>0x622B</code></td>
     <td></td>
   </tr>
@@ -852,9 +1368,8 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>x&#772;<sub>2</sub></code></td>
-    <td><code>&amp;xmean2;</code></td>
-    <td><code>&amp;xmoy2;</code></td>
+    <td colspan="2"><code>x̄<sub>2</sub></code></td>
+    <td colspan="2"><code>x̄2</code></td>
     <td><code>0x622E</code></td>
     <td></td>
   </tr>
@@ -892,19 +1407,19 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>s</code></td>
-    <td colspan="2"><code>_s</code></td>
+    <td colspan="2"><code>𝗌</code></td>
     <td><code>0x6234</code></td>
-    <td>Variable s</td>
+    <td>Variable s (U+1D5CC)</td>
   </tr>
   <tr>
+    <td colspan="2"><code>r<sup>2</sup></code></td>
     <td colspan="2"><code>r²</code></td>
-    <td colspan="2"></td>
     <td><code>0x6235</code></td>
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>R<sup>2</sup></code></td>
     <td colspan="2"><code>R²</code></td>
-    <td colspan="2"></td>
     <td><code>0x6236</code></td>
     <td></td>
   </tr>
@@ -946,6 +1461,18 @@ Lists can be written as:
     <td colspan="2"><code>v(<i>n</i>Min)</code></td>
     <td colspan="2"><code>v(nMin)</code></td>
     <td><code>0x6305</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>u(<i>n</i>-1)</code></td>
+    <td colspan="2"><code>u(n-1)</code></td>
+    <td><code>0x6306</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>v(<i>n</i>-1)</code></td>
+    <td colspan="2"><code>v(n-1)</code></td>
+    <td><code>0x6307</code></td>
     <td></td>
   </tr>
   <tr>
@@ -1171,9 +1698,9 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code><b>N</b></code></td>
-    <td colspan="2"><code>&amp;N;</code></td>
+    <td colspan="2"><code>𝐍</code></td>
     <td><code>0x632B</code></td>
-    <td></td>
+    <td>Bold N (U+1D40D)</td>
   </tr>
   <tr>
     <td colspan="2"><code>I%</code></td>
@@ -1254,6 +1781,13 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td><code>TraceStep</code></td>
+    <td><code>TracePas</code></td>
+    <td colspan="2"></td>
+    <td><code>0x6338</code></td>
+    <td></td>
+  </tr>
+  <tr>
     <td colspan="2"><code>Radian</code></td>
     <td colspan="2"></td>
     <td><code>0x64</code></td>
@@ -1312,19 +1846,19 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>≤</code></td>
-    <td colspan="2"><code>&lt;=</code></td>
+    <td colspan="2"></td>
     <td><code>0x6D</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>≥</code></td>
-    <td colspan="2"><code>&gt;=</code></td>
+    <td colspan="2"></td>
     <td><code>0x6E</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>≠</code></td>
-    <td colspan="2"><code>!=</code></td>
+    <td colspan="2"></td>
     <td><code>0x6F</code></td>
     <td></td>
   </tr>
@@ -1552,23 +2086,20 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9723;</code></td>
-    <td><code>&amp;square;</code></td>
-    <td><code>&amp;carré;</code></td>
+    <td colspan="2"><code>◻</code></td>
+    <td colspan="2"></td>
     <td><code>0x7F</code></td>
     <td>Square plot pointer</td>
   </tr>
   <tr>
-    <td colspan="2"><code>+</code></td>
-    <td><code>&amp;cross;</code></td>
-    <td><code>&amp;croix;</code></td>
+    <td colspan="2"><code>✛</code></td>
+    <td colspan="2"></td>
     <td><code>0x80</code></td>
     <td>Cross plot pointer</td>
   </tr>
   <tr>
     <td colspan="2"><code>·</code></td>
-    <td><code>·</code> or <code>&amp;dot;</code></td>
-    <td><code>·</code> or <code>&amp;point;</code></td>
+    <td colspan="2"></td>
     <td><code>0x81</code></td>
     <td>Pixel plot pointer</td>
   </tr>
@@ -1697,56 +2228,56 @@ Lists can be written as:
     <td><code>Arrangement</code></td>
     <td colspan="2"></td>
     <td><code>0x94</code></td>
-    <td>Don't forget spaces before and after</td>
+    <td>Don’t forget spaces before and after</td>
   </tr>
   <tr>
     <td><code>nCr</code></td>
     <td><code>Combinaison</code></td>
     <td colspan="2"></td>
     <td><code>0x95</code></td>
-    <td>Don't forget spaces before and after</td>
+    <td>Don’t forget spaces before and after</td>
   </tr>
   <tr>
     <td><code>FnOn</code></td>
     <td><code>FonctAff</code></td>
     <td colspan="2"></td>
     <td><code>0x96</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>FnOff</code></td>
     <td><code>FonctNAff</code></td>
     <td colspan="2"></td>
     <td><code>0x97</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>StorePic</code></td>
     <td><code>SauveImage</code></td>
     <td colspan="2"></td>
     <td><code>0x98</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>RecallPic</code></td>
     <td><code>RappelImage</code></td>
     <td colspan="2"></td>
     <td><code>0x99</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>StoreGBD</code></td>
     <td><code>SauveBDG</code></td>
     <td colspan="2"></td>
     <td><code>0x9A</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>RecallGBD</code></td>
     <td><code>RappelBDG</code></td>
     <td colspan="2"></td>
     <td><code>0x9B</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Line(</code></td>
@@ -1760,7 +2291,7 @@ Lists can be written as:
     <td><code>Verticale</code></td>
     <td colspan="2"></td>
     <td><code>0x9D</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Pt-On(</code></td>
@@ -1821,7 +2352,7 @@ Lists can be written as:
     <td><code>Horizontale</code></td>
     <td colspan="2"></td>
     <td><code>0xA6</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Tangent(</code></td>
@@ -1835,14 +2366,14 @@ Lists can be written as:
     <td><code>DessinRecip</code></td>
     <td colspan="2"></td>
     <td><code>0xA8</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>DrawF</code></td>
     <td><code>DessFonct</code></td>
     <td colspan="2"></td>
     <td><code>0xA9</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Str1</code> to <code>Str9</code></td>
@@ -1867,7 +2398,7 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>π</code></td>
-    <td colspan="2"><code>π</code> or <code>&amp;pi;</code></td>
+    <td colspan="2"></td>
     <td><code>0xAC</code></td>
     <td></td>
   </tr>
@@ -1999,14 +2530,14 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;Nom(</code></td>
-    <td colspan="2"><code>>Nom(</code></code></td>
+    <td colspan="2"><code>▶Nom(</code></td>
+    <td colspan="2"><code>>Nom(</code></td>
     <td><code>0xBB05</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;Eff(</code></td>
-    <td colspan="2"><code>>Eff(</code></code></td>
+    <td colspan="2"><code>▶Eff(</code></td>
+    <td colspan="2"><code>>Eff(</code></td>
     <td><code>0xBB06</code></td>
     <td></td>
   </tr>
@@ -2094,9 +2625,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td><code>χ<sup>2</sup>cdf(</code></td>
+    <td><code>χ<sup>2</sup>FRép(</code></td>
     <td><code>χ²cdf(</code></td>
     <td><code>χ²FRép(</code></td>
-    <td colspan="2"></td>
     <td><code>0xBB13</code></td>
     <td></td>
   </tr>
@@ -2165,9 +2697,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td><code>χ<sup>2</sup>pdf(</code></td>
+    <td><code>χ<sup>2</sup>Fdp(</code></td>
     <td><code>χ²pdf(</code></td>
     <td><code>χ²Fdp(</code></td>
-    <td colspan="2"></td>
     <td><code>0xBB1D</code></td>
     <td></td>
   </tr>
@@ -2290,46 +2823,45 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9654;Rect</code></td>
+    <td colspan="2"><code>▶Rect</code></td>
     <td colspan="2"><code>&gt;Rect</code></td>
     <td><code>0xBB2F</code></td>
     <td></td>
   </tr>
   <tr>
-    <td><code>&#9654;Polar</code></td>
-    <td><code>&#9654;Polaire</code></td>
+    <td><code>▶Polar</code></td>
+    <td><code>▶Polaire</code></td>
     <td><code>&gt;Polar</code></td>
     <td><code>&gt;Polaire</code></td>
     <td><code>0xBB30</code></td>
     <td></td>
   </tr>
   <tr>
-    <td><code><i>e</i></code></td>
-    <td><code>e_</code></td>
-    <td colspan="2"></td>
+    <td colspan="2"><code><i>e</i></code></td>
+    <td colspan="2"><code>𝑒</code></td>
     <td><code>0xBB31</code></td>
-    <td>Exponential number (Euler's constant)</td>
+    <td>Euler’s constant (U+1D452)</td>
   </tr>
   <tr>
     <td><code>SinReg</code></td>
     <td><code>RegSin</code></td>
     <td colspan="2"></td>
     <td><code>0xBB32</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Logistic</code></td>
     <td><code>Logistique</code></td>
     <td colspan="2"></td>
     <td><code>0xBB33</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>LinRegTTest</code></td>
     <td><code>RegLinTTest</code></td>
     <td colspan="2"></td>
     <td><code>0xBB34</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>ShadeNorm(</code></td>
@@ -2346,9 +2878,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td><code>Shadeχ<sup>2</sup>(</code></td>
+    <td><code>Ombreχ<sup>2</sup>(</code></td>
     <td><code>Shadeχ²(</code></td>
     <td><code>Ombreχ²(</code></td>
-    <td colspan="2"></td>
     <td><code>0xBB37</code></td>
     <td></td>
   </tr>
@@ -2361,18 +2894,18 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td><code>Matr&#9654;list(</code></td>
-    <td><code>Matr&#9654;liste(</code></td>
-    <td><code>Matr>list(</code></code></td>
-    <td><code>Matr>liste(</code></code></td>
+    <td><code>Matr▶list(</code></td>
+    <td><code>Matr▶liste(</code></td>
+    <td><code>Matr>list(</code></td>
+    <td><code>Matr>liste(</code></td>
     <td><code>0xBB39</code></td>
     <td></td>
   </tr>
   <tr>
-    <td><code>List&#9654;matr(</code></td>
-    <td><code>Liste&#9654;matr(</code></td>
-    <td><code>List>matr(</code></code></td>
-    <td><code>Liste>matr(</code></code></td>
+    <td><code>List▶matr(</code></td>
+    <td><code>Liste▶matr(</code></td>
+    <td><code>List>matr(</code></td>
+    <td><code>Liste>matr(</code></td>
     <td><code>0xBB3A</code></td>
     <td></td>
   </tr>
@@ -2386,7 +2919,7 @@ Lists can be written as:
     <td colspan="2"><code>T-Test</code></td>
     <td colspan="2"></td>
     <td><code>0xBB3C</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>2-SampZTest(</code></td>
@@ -2408,8 +2941,8 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>χ<sup>2</sup>-Test(</code></td>
     <td colspan="2"><code>χ²-Test(</code></td>
-    <td colspan="2"></td>
     <td><code>0xBB40</code></td>
     <td></td>
   </tr>
@@ -2418,7 +2951,7 @@ Lists can be written as:
     <td><code>ZIntConf</code></td>
     <td colspan="2"></td>
     <td><code>0xBB41</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>2-SampZInt(</code></td>
@@ -2450,35 +2983,35 @@ Lists can be written as:
     <td><code>2-CompTTest</code></td>
     <td colspan="2"></td>
     <td><code>0xBB46</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>2-SampFTest</code></td>
     <td><code>2-CompFTest</code></td>
     <td colspan="2"></td>
     <td><code>0xBB47</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>TInterval</code></td>
     <td><code>TIntConf</code></td>
     <td colspan="2"></td>
     <td><code>0xBB48</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>2-SampTInt</code></td>
     <td><code>2-CompTInt</code></td>
     <td colspan="2"></td>
     <td><code>0xBB49</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>SetUpEditor</code></td>
     <td><code>ListesDéfaut</code></td>
     <td colspan="2"></td>
     <td><code>0xBB4A</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>Pmt_End</code></td>
@@ -2546,19 +3079,19 @@ Lists can be written as:
     <td><code>EffVar</code></td>
     <td colspan="2"></td>
     <td><code>0xBB54</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
-    <td><code>Equ&#9654;String(</code></td>
-    <td><code>Equ&#9654;Chaîne(</code></td>
+    <td><code>Equ▶String(</code></td>
+    <td><code>Equ▶Chaîne(</code></td>
     <td><code>Equ&gt;String(</code></td>
     <td><code>Equ&gt;Chaîne(</code></td>
     <td><code>0xBB55</code></td>
     <td></td>
   </tr>
   <tr>
-    <td><code>String&#9654;Equ(</code></td>
-    <td><code>Chaîne&#9654;Equ(</code></td>
+    <td><code>String▶Equ(</code></td>
+    <td><code>Chaîne▶Equ(</code></td>
     <td><code>String&gt;Equ(</code></td>
     <td><code>Chaîne&gt;Equ(</code></td>
     <td><code>0xBB56</code></td>
@@ -2630,14 +3163,14 @@ Lists can be written as:
     <td colspan="2"><code>Archive</code></td>
     <td colspan="2"></td>
     <td><code>0xBB68</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>UnArchive</code></td>
     <td><code>Désarchive</code></td>
     <td colspan="2"></td>
     <td><code>0xBB69</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Asm(</code></td>
@@ -2655,7 +3188,7 @@ Lists can be written as:
     <td colspan="2"><code>AsmPrgm</code></td>
     <td colspan="2"></td>
     <td><code>0xBB6C</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Á</code></td>
@@ -2916,6 +3449,24 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code>´</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB9A</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>`</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB9B</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>¨</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBB9C</code></td>
+    <td></td>
+  </tr>
+  <tr>
     <td colspan="2"><code>¿</code></td>
     <td colspan="2"></td>
     <td><code>0xBB9D</code></td>
@@ -2929,71 +3480,92 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>α</code></td>
-    <td colspan="2"><code>&amp;alpha;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBB9F</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>β</code></td>
-    <td><code>&amp;beta;</code></td>
-    <td><code>&amp;bêta;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA0</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>Δ</code></td>
-    <td colspan="2"><code>&amp;Delta;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA2</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>δ</code></td>
-    <td colspan="2"><code>&amp;delta;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA3</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>ε</code></td>
-    <td colspan="2"><code>&amp;epsilon;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA4</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>λ</code></td>
-    <td colspan="2"><code>&amp;lambda;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA5</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>μ</code></td>
-    <td colspan="2"><code>μ</code> or <code>µ</code> or <code>&amp;mu;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA6</code></td>
-    <td>The first letter is the greek letter mu while the second one is the micro sign</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>π</code></td>
+    <td colspan="2"><code>&amp;letterpi;</code></td>
+    <td><code>0xBBA7</code></td>
+    <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>ρ</code></td>
-    <td><code>&amp;rho;</code></td>
-    <td><code>&amp;rhô;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA8</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>Σ</code></td>
-    <td colspan="2"><code>&amp;Sigma;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBA9</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>φ</code></td>
-    <td colspan="2"><code>&amp;phi;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBAB</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>Ω</code></td>
-    <td><code>&amp;Omega;</code></td>
-    <td><code>&amp;Oméga;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBAC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>p̂</code></td>
+    <td colspan="2"><code>&amp;letterpcirc;</code></td>
+    <td><code>0xBBAD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>χ</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBAE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>Ϝ</code></td>
+    <td colspan="2"><code>&amp;letterF;</code></td>
+    <td><code>0xBBAF</code></td>
     <td></td>
   </tr>
   <tr>
@@ -3010,13 +3582,13 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code>σ</code></td>
-    <td colspan="2"><code>&amp;sigma;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBCB</code></td>
     <td></td>
   </tr>
   <tr>
     <td colspan="2"><code>τ</code></td>
-    <td colspan="2"><code>&amp;tau;</code></td>
+    <td colspan="2"></td>
     <td><code>0xBBCC</code></td>
     <td></td>
   </tr>
@@ -3027,16 +3599,243 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td><code>GarbageCollect</code></td>
+    <td><code>RéorganiserMém</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBCE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>~</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBCF</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>@</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBD1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>#</code></td>
+    <td colspan="2"><code>\#</code></td>
+    <td><code>0xBBD2</code></td>
+    <td>Must be escaped as it is used to declare comments</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>$</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBD3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&amp;</code></td>
+    <td colspan="2"><code>&amp;amp;</code></td>
+    <td><code>0xBBD4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>`</code></td>
+    <td colspan="2"><code>&amp;grave2;</code></td>
+    <td><code>0xBBD5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>;</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBD6</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>\</code></td>
+    <td colspan="2"><code>\\</code></td>
+    <td><code>0xBBD7</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>|</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBD8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>_</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBD9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>%</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBDA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>…</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBDB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>∠</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBDC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>ß</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBDD</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sup>x</sup></code></td>
+    <td colspan="2"><code>&amp;xexpon;</code></td>
+    <td><code>0xBBDE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>T</sub></code></td>
+    <td colspan="2"><code>&amp;T_;</code></td>
+    <td><code>0xBBDF</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>0</sub></code></td>
+    <td colspan="2"><code>₀</code></td>
+    <td><code>0xBBE0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>1</sub></code></td>
+    <td colspan="2"><code>₁</code></td>
+    <td><code>0xBBE1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>2</sub></code></td>
+    <td colspan="2"><code>₂</code></td>
+    <td><code>0xBBE2</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>3</sub></code></td>
+    <td colspan="2"><code>₃</code></td>
+    <td><code>0xBBE3</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>4</sub></code></td>
+    <td colspan="2"><code>₄</code></td>
+    <td><code>0xBBE4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>5</sub></code></td>
+    <td colspan="2"><code>₅</code></td>
+    <td><code>0xBBE5</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>6</sub></code></td>
+    <td colspan="2"><code>₆</code></td>
+    <td><code>0xBBE6</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>7</sub></code></td>
+    <td colspan="2"><code>₇</code></td>
+    <td><code>0xBBE7</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>8</sub></code></td>
+    <td colspan="2"><code>₈</code></td>
+    <td><code>0xBBE8</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>9</sub></code></td>
+    <td colspan="2"><code>₉</code></td>
+    <td><code>0xBBE9</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code><sub>10</sub></code></td>
+    <td colspan="2"><code>₁₀</code></td>
+    <td><code>0xBBEA</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>←</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBEB</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>→</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBEC</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>↑</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBED</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>↓</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBEE</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>×</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBF0</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>∫</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBF1</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>⬆</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBF2</code></td>
+    <td>Bold upwards arrow</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>⬇</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBF3</code></td>
+    <td>Bold downwards arrow</td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>√</code></td>
+    <td colspan="2"></td>
+    <td><code>0xBBF4</code></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code style="color:black;background-color:white">=</code></td>
+    <td colspan="2"><code>&amp;invertedequal;</code></td>
+    <td><code>0xBBF5</code></td>
+    <td>Inverted equal sign</td>
+  </tr>
+  <tr>
     <td colspan="2"><code>√(</code></td>
-    <td><code>√(</code> or <code>sqrt(</code></td>
-    <td><code>√(</code> or <code>racine(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBC</code></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#8731;(</code></td>
-    <td><code>&#8731;(</code> or <code>cbrt(</code></td>
-    <td><code>&#8731;(</code> or <code>racine3(</code></td>
+    <td colspan="2"><code>∛(</code></td>
+    <td colspan="2"></td>
     <td><code>0xBD</code></td>
     <td></td>
   </tr>
@@ -3059,7 +3858,7 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>&#9192;^(</code></td>
+    <td colspan="2"><code><small>10</small>^(</code></td>
     <td colspan="2"><code>10^(</code></td>
     <td><code>0xC1</code></td>
     <td></td>
@@ -3071,8 +3870,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Arcsin(</code></td>
-    <td colspan="2"></td>
+    <td><code>sin<sup>-1</sup>(</code></td>
+    <td><code>Arcsin(</code></td>
+    <td><code>sin-1(</code></td>
+    <td></td>
     <td><code>0xC3</code></td>
     <td></td>
   </tr>
@@ -3083,8 +3884,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Arccos(</code></td>
-    <td colspan="2"></td>
+    <td><code>cos<sup>-1</sup>(</code></td>
+    <td><code>Arccos(</code></td>
+    <td><code>cos-1(</code></td>
+    <td></td>
     <td><code>0xC5</code></td>
     <td></td>
   </tr>
@@ -3095,8 +3898,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2"><code>Arctan(</code></td>
-    <td colspan="2"></td>
+    <td><code>tan<sup>-1</sup>(</code></td>
+    <td><code>Arctan(</code></td>
+    <td><code>tan-1(</code></td>
+    <td></td>
     <td><code>0xC7</code></td>
     <td></td>
   </tr>
@@ -3108,9 +3913,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td><code>Arcsinh(</code></td>
+    <td><code>sinh<sup>-1</sup>(</code></td>
     <td><code>Argsh(</code></td>
-    <td colspan="2"></td>
+    <td><code>sinh-1(</code></td>
+    <td></td>
     <td><code>0xC9</code></td>
     <td></td>
   </tr>
@@ -3122,9 +3928,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td><code>Arccosh(</code></td>
+    <td><code>cosh<sup>-1</sup>(</code></td>
     <td><code>Argch(</code></td>
-    <td colspan="2"></td>
+    <td><code>cosh-1(</code></td>
+    <td></td>
     <td><code>0xCB</code></td>
     <td></td>
   </tr>
@@ -3136,9 +3943,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
-    <td><code>Arctanh(</code></td>
+    <td><code>tanh<sup>-1</sup>(</code></td>
     <td><code>Argth(</code></td>
-    <td colspan="2"></td>
+    <td><code>tanh-1(</code></td>
+    <td></td>
     <td><code>0xCD</code></td>
     <td></td>
   </tr>
@@ -3146,7 +3954,7 @@ Lists can be written as:
     <td colspan="2"><code>If</code></td>
     <td colspan="2"></td>
     <td><code>0xCE</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Then</code></td>
@@ -3158,19 +3966,19 @@ Lists can be written as:
     <td colspan="2"><code>Else</code></td>
     <td colspan="2"></td>
     <td><code>0xD0</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>While</code></td>
     <td colspan="2"></td>
     <td><code>0xD1</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Repeat</code></td>
     <td colspan="2"></td>
     <td><code>0xD2</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>For(</code></td>
@@ -3194,19 +4002,19 @@ Lists can be written as:
     <td colspan="2"><code>Lbl</code></td>
     <td colspan="2"></td>
     <td><code>0xD6</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Goto</code></td>
     <td colspan="2"></td>
     <td><code>0xD7</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Pause</code></td>
     <td colspan="2"></td>
     <td><code>0xD8</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Stop</code></td>
@@ -3230,19 +4038,19 @@ Lists can be written as:
     <td colspan="2"><code>Input</code></td>
     <td colspan="2"></td>
     <td><code>0xDC</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Prompt</code></td>
     <td colspan="2"></td>
     <td><code>0xDD</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Disp</code></td>
     <td colspan="2"></td>
     <td><code>0xDE</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>DispGraph</code></td>
@@ -3327,11 +4135,10 @@ Lists can be written as:
     <td></td>
   </tr>
   <tr>
+    <td colspan="2"><code><small>L</small></code></td>
     <td colspan="2"><code>ʟ</code></td>
-    <td><code>&amp;list;</code></td>
-    <td><code>&amp;liste;</code></td>
     <td><code>0xEB</code></td>
-    <td></td>
+    <td>List prefix (U+029F)</td>
   </tr>
   <tr>
     <td><code>Plot1(</code></td>
@@ -3362,8 +4169,7 @@ Lists can be written as:
   </tr>
   <tr>
     <td colspan="2"><code><sup>x</sup>√</code></td>
-    <td><code>&amp;xrt;</code></td>
-    <td><code>&amp;racinex;</code></td>
+    <td colspan="2"><code>&amp;xrt;</code></td>
     <td><code>0xF1</code></td>
     <td></td>
   </tr>
@@ -3372,42 +4178,42 @@ Lists can be written as:
     <td><code>Stats 1-Var</code></td>
     <td colspan="2"></td>
     <td><code>0xF2</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>2-Var Stats</code></td>
     <td><code>Stats 2-Var</code></td>
     <td colspan="2"></td>
     <td><code>0xF3</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>LinReg(a+bx)</code></td>
     <td><code>RegLin(a+bx)</code></td>
     <td colspan="2"></td>
     <td><code>0xF4</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>ExpReg</code></td>
     <td><code>RegExp</code></td>
     <td colspan="2"></td>
     <td><code>0xF5</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>LnReg</code></td>
     <td><code>RegLn</code></td>
     <td colspan="2"></td>
     <td><code>0xF6</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>PwrReg</code></td>
     <td><code>RegPuiss</code></td>
     <td colspan="2"></td>
     <td><code>0xF7</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td colspan="2"><code>Med-Med</code></td>
@@ -3427,7 +4233,7 @@ Lists can be written as:
     <td><code>EffListe</code></td>
     <td colspan="2"></td>
     <td><code>0xFA</code></td>
-    <td>Don't forget the space at the end</td>
+    <td>Don’t forget the space at the end</td>
   </tr>
   <tr>
     <td><code>ClrTable</code></td>
@@ -3462,6 +4268,6 @@ Lists can be written as:
     <td><code>RegLin(ax+b)</code></td>
     <td colspan="2"></td>
     <td><code>0xFF</code></td>
-    <td></td>
+    <td>Don’t forget the space at the end</td>
   </tr>
 </table>
